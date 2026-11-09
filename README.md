@@ -48,12 +48,11 @@ The weighted late-fusion experiment selected a text weight of 1.0 on the develop
 
 ### Test Performance Comparison
 
-![Test model comparison](results/figures/test_model_comparison.png)
+![Test performance comparison](results/figures/part7_five_model_test_comparison.png)
 
 ### Graduate Experiment: Weighted Late Fusion
 
-![Weighted late fusion results](results/figures/weighted_late_fusion.png)
-
+![Weighted late fusion performance](results/figures/part5_weighted_late_fusion_performance.png)
 
 ## 4. Repository Structure
 
