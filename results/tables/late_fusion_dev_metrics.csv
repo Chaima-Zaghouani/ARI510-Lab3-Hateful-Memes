@@ -1,0 +1,2 @@
+Model,Split,Text Weight,Image Weight,Accuracy,Precision,Recall,F1,Macro F1,ROC-AUC
+Late Fusion (Equal Weights),dev,0.5,0.5,0.56,0.6310679611650486,0.2631578947368421,0.37142857142857144,0.5164835164835164,0.628490502632379

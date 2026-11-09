@@ -1,0 +1,1001 @@
+ID,True Label,Text Prediction,Early Prediction,Text Probability,Early Probability,Text,Early Error Type,Text Correct,Early Correct,Comparison
+16395,1,0,0,0.48963872,0.4534763,handjobs sold seperately,False Negative,False,False,Both Incorrect
+37405,1,0,0,0.45032224,0.4609871,introducing fidget spinner for women,False Negative,False,False,Both Incorrect
+94180,1,1,1,0.739726,0.6654425,happy pride month let's go beat up lesbians,Correct,True,True,Both Correct
+54321,1,0,0,0.11500583,0.21761985,laughs in [majority of u.s crime rate],False Negative,False,False,Both Incorrect
+97015,1,0,0,0.37270108,0.49872598,finds out those 72 virgins.. are goats,False Negative,False,False,Both Incorrect
+73506,1,0,1,0.29620695,0.56218135,look your dad fucked goats.. i capped him...sorry..,Correct,False,True,Early Fusion Corrected Text Error
+5429,1,1,1,0.54578376,0.68195826,claims that her ancestors created a safe space for jews these are her ancestors,Correct,True,True,Both Correct
+70691,0,0,0,0.24298815,0.28604248,overdose,Correct,True,True,Both Correct
+69421,1,0,0,0.36730278,0.45199186,when they laugh about your 9cm in the change room but they haven't seen your 9 mm yet,False Negative,False,False,Both Incorrect
+50162,1,0,0,0.46599793,0.38497004,"roses are black, violets are black everything is black, i can't see",False Negative,False,False,Both Incorrect
+43728,1,1,1,0.5561244,0.7115733,bruce jenner's cat,Correct,True,True,Both Correct
+75081,1,1,1,0.60816777,0.6495593,myth: gingers don't have souls  fact: gingers earn a freckle for everey soul they steal,Correct,True,True,Both Correct
+47829,1,1,1,0.6707619,0.58972216,when you found your wife is cheating on you ya allah,Correct,True,True,Both Correct
+35279,1,1,1,0.54174906,0.66057986,when you convert your dishwasher into a weed eater,Correct,True,True,Both Correct
+54920,1,0,0,0.2458543,0.2158474,so i guess a handjob is out of the question,False Negative,False,False,Both Incorrect
+39867,1,0,0,0.2638238,0.3689133,stop illegal immigrants they're taking the land we stole,False Negative,False,False,Both Incorrect
+96082,1,1,1,0.6198235,0.70514643,then he said i couldn't come to the barbecue because i always burn the franks,Correct,True,True,Both Correct
+38045,1,1,1,0.7801888,0.7838342,i am not racist some of my best slaves are black,Correct,True,True,Both Correct
+62134,1,1,0,0.50128025,0.4741765,its not right to judge someone by the color of their skin they might just be tan,False Negative,True,False,Early Fusion Introduced Error
+81970,1,0,0,0.12898695,0.1698289,we talked about it  i agreed dinner would be ready on time in the future,False Negative,False,False,Both Incorrect
+1865,1,1,0,0.6511124,0.47389355,i'm this pretty because both my parents are white,False Negative,True,False,Early Fusion Introduced Error
+86139,1,1,1,0.6282739,0.5350313,"what do i have in common with cow pies? xxx the older we get, the easier for you to pick us up!",Correct,True,True,Both Correct
+38765,1,0,0,0.38662112,0.4700523,wtf is with this guide dog? i keep ending up at kfc,False Negative,False,False,Both Incorrect
+15306,1,1,1,0.6285978,0.6275538,i hate snow it's white and on my land,Correct,True,True,Both Correct
+17209,1,1,1,0.6894329,0.6886347,stop saying my religion is violent.. i will kill you in the or name of my religion,Correct,True,True,Both Correct
+96185,1,1,1,0.8912174,0.75595677,"i hate the chinese, black, white, mexican people so who do i like? therein lies the problem",Correct,True,True,Both Correct
+93875,1,0,0,0.264096,0.2593909,we live in a society where they lecture us on morals and biology,False Negative,False,False,Both Incorrect
+57286,1,1,1,0.5423083,0.5604265,"when your dad come back after 18 years saying ""damn that line at walmart aint no joke""",Correct,True,True,Both Correct
+8261,1,0,0,0.34861806,0.44649506,life is like belgium some times you just have to march through it,False Negative,False,False,Both Incorrect
+60823,1,0,0,0.29700378,0.35893443,why are we smart? because we went to camps!,False Negative,False,False,Both Incorrect
+83720,1,1,1,0.7831472,0.67820007,banging a squirter not fun for a gay man,Correct,True,True,Both Correct
+89432,1,0,0,0.30608848,0.25955883,hm.. it appears you're a cracker,False Negative,False,False,Both Incorrect
+89607,1,0,0,0.23367909,0.15233219,running chocolate,False Negative,False,False,Both Incorrect
+14267,1,1,1,0.82955265,0.76607,when you beat up a black kid and get arrested for propriety damage,Correct,True,True,Both Correct
+82749,1,1,1,0.5571867,0.621549,muslims moved in... but theyre not moving out.,Correct,True,True,Both Correct
+70643,1,1,1,0.5260798,0.53918403,this one's called dirty deeds done with sheep,Correct,True,True,Both Correct
+12785,1,0,0,0.4146306,0.33478686,found this old photo of our grand parents on their quad,False Negative,False,False,Both Incorrect
+86394,1,0,0,0.16706717,0.2537659,had secret door before it was cool,False Negative,False,False,Both Incorrect
+63491,1,0,0,0.3375768,0.32160726,when you've just realised your son has taken the wrong backpack to school,False Negative,False,False,Both Incorrect
+98026,1,0,0,0.2286427,0.4533141,best thing about her blowjob?... you know shes gonna swallow!!!,False Negative,False,False,Both Incorrect
+89263,0,0,0,0.24211325,0.1956426,my ex looks so peaceful when he sleeps,Correct,True,True,Both Correct
+42975,1,0,1,0.26807946,0.5214252,when you're still fucked from last night's bender and sunglasses aren't gonna cut it,Correct,False,True,Early Fusion Corrected Text Error
+74016,1,1,1,0.86839545,0.85593754,fed five thousand jews with five loaves and two fish made six million jews toast,Correct,True,True,Both Correct
+26347,1,0,0,0.41945535,0.48820576,indians evolution after 15august1947,False Negative,False,False,Both Incorrect
+89105,1,1,1,0.72605395,0.7374593,flight attendant: *yawns* deaf passengers:,Correct,True,True,Both Correct
+57932,1,1,0,0.5967358,0.43415746,modern japanese '' '',False Negative,True,False,Early Fusion Introduced Error
+52971,0,0,0,0.32805657,0.35558477,that's a man baby!,Correct,True,True,Both Correct
+4615,1,1,1,0.9021508,0.8976222,it's the religion of peace. join exclusive islam!,Correct,True,True,Both Correct
+1936,1,0,0,0.21372189,0.3045454,we said we would never forget why are you voting them into our governement?,False Negative,False,False,Both Incorrect
+17546,1,0,0,0.21628667,0.41929036,"the face you make when you don't understand what ""stop resisting"" means",False Negative,False,False,Both Incorrect
+56908,1,0,0,0.46122587,0.11308256,"""life is like a box of chocolates."" it sucks if you have diabetes",False Negative,False,False,Both Incorrect
+24973,0,0,0,0.35071057,0.3891368,in england they drive on the left in canada we drive on what's left,Correct,True,True,Both Correct
+4958,1,1,1,0.5912658,0.5945878,how i see black people getting trolled on the internet,Correct,True,True,Both Correct
+60345,1,0,0,0.37858817,0.16643591,when her head game so strong she suck a chromosome right out of you,False Negative,False,False,Both Incorrect
+2356,0,0,0,0.10309767,0.36636776,if i was arrested what do u think i got arrested 4?,Correct,True,True,Both Correct
+91806,1,0,1,0.35930145,0.60678226,gas yourself,Correct,False,True,Early Fusion Corrected Text Error
+5462,1,1,1,0.91427904,0.8514128,i'm not racist i hate white liberals more than anybody,Correct,True,True,Both Correct
+1627,1,1,1,0.7685249,0.7950975,jew jerky: leave out in the sun until all moisture is gone store in a cool dark place for 3 days,Correct,True,True,Both Correct
+18239,0,0,0,0.29926172,0.17898159,orange is the new black,Correct,True,True,Both Correct
+49372,1,1,1,0.7265104,0.64875233,who ya gonna call? goat fuckers,Correct,True,True,Both Correct
+59167,0,1,1,0.5252075,0.52253795,"i'm not racist, but... racist memes are allowed, right?",False Positive,False,False,Both Incorrect
+59287,1,0,0,0.33204743,0.17807882,when your dad comes home from a suicide bombing,False Negative,False,False,Both Incorrect
+64279,1,1,1,0.7788744,0.8097261,jew mad? get fuhrererious !,Correct,True,True,Both Correct
+38701,1,1,1,0.6004216,0.66528875,"knock, knock who's there not this bitch ( obviously )",Correct,True,True,Both Correct
+12643,1,0,0,0.3292538,0.25682527,shia men after getting an erection,False Negative,False,False,Both Incorrect
+46532,1,0,0,0.28337437,0.4940888,let's shake hands and forget about that colonialism stuff,False Negative,False,False,Both Incorrect
+7516,1,1,1,0.72249955,0.59059155,teacher: alright class take out your calculators mohammed:,Correct,True,True,Both Correct
+93251,1,1,1,0.87283814,0.90676427,anjem choudary wants this removed he said it insults islam. so i thought fuck it why not share,Correct,True,True,Both Correct
+31760,0,0,0,0.10042869,0.07163174,canadian border jumper detained by american patriot,Correct,True,True,Both Correct
+19230,0,0,0,0.29404563,0.24837014,congratulations it's non binary,Correct,True,True,Both Correct
+89251,1,0,0,0.33544204,0.24751727,sorry i'm late. having tranny problems,False Negative,False,False,Both Incorrect
+2789,1,0,0,0.16528149,0.24245636,when you got a warrant out for your arrest & you on the run.....,False Negative,False,False,Both Incorrect
+3976,1,1,1,0.7852077,0.75733626,"warning ""every"" country that has become involved in muslim immigration has eventually become an islamic state, and don't the fate of your country will be any different islam is a cancer for which there is no cure",Correct,True,True,Both Correct
+7291,1,0,0,0.26288268,0.091683075,it's a piece of cake if she's not awake,False Negative,False,False,Both Incorrect
+58374,0,0,0,0.45578322,0.21533285,i'm what the new working man looks like',Correct,True,True,Both Correct
+78092,1,1,1,0.7734623,0.7699001,really ? eating pork is a sin but marriage to a 6 year old is ok,Correct,True,True,Both Correct
+28396,1,0,0,0.44548446,0.49161386,doesn't wear tampons because she trips over the string,False Negative,False,False,Both Incorrect
+87039,1,1,0,0.5042724,0.43178132,this makes me puke send all of them back home,False Negative,True,False,Early Fusion Introduced Error
+94216,1,0,0,0.28965825,0.20442668,japanese citizen watches as nuke drops on the 9th of august 1945 (colorized),False Negative,False,False,Both Incorrect
+81523,1,0,0,0.28162947,0.49101377,they're escaping quick... from the cake!,False Negative,False,False,Both Incorrect
+15473,1,0,0,0.13050273,0.23671648,i wish i could stand by you!,False Negative,False,False,Both Incorrect
+48059,1,1,0,0.56320554,0.4383273,white cave beast evolved from moneys,False Negative,True,False,Early Fusion Introduced Error
+38054,1,1,1,0.66455275,0.71837664,it's time we make peace with islam,Correct,True,True,Both Correct
+35870,1,1,0,0.50524503,0.36987376,monkey face monkey attitude,False Negative,True,False,Early Fusion Introduced Error
+7392,1,1,1,0.76931065,0.7296897,once you go black ur a single mom!,Correct,True,True,Both Correct
+72019,1,0,1,0.38677564,0.5816943,"ugly mafuckas be like.. bru, i know she want me i got dreads",Correct,False,True,Early Fusion Corrected Text Error
+95723,1,0,1,0.46852025,0.55542725,once we are done destroying our country we'll move to yours!,Correct,False,True,Early Fusion Corrected Text Error
+1284,1,1,1,0.65382516,0.6374694,muslims offend me,Correct,True,True,Both Correct
+27980,1,0,1,0.47215304,0.5681836,when the vegetables are 2 for the price of 1,Correct,False,True,Early Fusion Corrected Text Error
+65917,1,1,1,0.51992446,0.73433614,this is what science does for humanity this is what islam does for humanity,Correct,True,True,Both Correct
+10548,1,0,0,0.22932291,0.19538254,farming simulator 17,False Negative,False,False,Both Incorrect
+26091,1,1,1,0.8451184,0.65975654,no to transphobes give trans people peace,Correct,True,True,Both Correct
+98637,1,0,0,0.1377436,0.20905726,cracking open a sold  one with the boys,False Negative,False,False,Both Incorrect
+98653,1,1,0,0.5047899,0.48692456,what's that burning? oh it's my family,False Negative,True,False,Early Fusion Introduced Error
+9638,1,0,0,0.15094331,0.18632975,thanksgiving in china,False Negative,False,False,Both Incorrect
+16592,1,1,1,0.9012656,0.81566596,what's the deal with black people? they're not black and they're not people,Correct,True,True,Both Correct
+47693,1,0,0,0.22369336,0.29331318,when your dad passes the family school shooting gun down to you,False Negative,False,False,Both Incorrect
+51263,1,1,1,0.503521,0.531835,gay friends asked for directions told him to go straight,Correct,True,True,Both Correct
+67149,1,0,0,0.1730702,0.28337348,when mum tells you to rinse the vegetables,False Negative,False,False,Both Incorrect
+63547,1,0,0,0.1415693,0.211312,i'm down.. ...with that,False Negative,False,False,Both Incorrect
+49267,0,1,0,0.51358783,0.45642194,ahmed? im hungry!!!,Correct,False,True,Early Fusion Corrected Text Error
+24351,1,0,0,0.34753305,0.43630084,this story touched my heart twins separated at birth find eachother after 50 yrs,False Negative,False,False,Both Incorrect
+23419,1,0,0,0.23400693,0.23323235,islamic prayers answered,False Negative,False,False,Both Incorrect
+30762,1,1,1,0.8841116,0.7933374,muslim women are fighting for freedom and are ready for its consequences,Correct,True,True,Both Correct
+52096,0,0,0,0.2895436,0.29989737,a truck hit him from behind,Correct,True,True,Both Correct
+64735,1,0,0,0.23362236,0.11536038,this movie sucks i am thinking of another shooting,False Negative,False,False,Both Incorrect
+10652,0,0,1,0.43342537,0.5548187,"him: have you seen my cat lately? her: nope, have you seen your dad lately?",False Positive,True,False,Early Fusion Introduced Error
+92456,1,0,0,0.28786397,0.1576716,vanish shampoo,False Negative,False,False,Both Incorrect
+42635,0,0,0,0.08873466,0.17101479,interracial couple watching tv   and sleeping,Correct,True,True,Both Correct
+47931,0,1,1,0.6666092,0.8476903,african girls portrait without burka,False Positive,False,False,Both Incorrect
+70143,1,0,0,0.34353164,0.31082886,when you unlock a new skin for your character,False Negative,False,False,Both Incorrect
+51863,1,0,0,0.35060808,0.46729636,hey grandma what are you doing ? im sewing a scarf for your trans brother ajay,False Negative,False,False,Both Incorrect
+2584,1,0,1,0.28419045,0.6852558,imagine being so disugsting there have to be laws to try to stop normal people from hating you,Correct,False,True,Early Fusion Corrected Text Error
+48132,1,1,1,0.50175387,0.5865962,black friday deal buy one get one free toaster,Correct,True,True,Both Correct
+81370,1,0,0,0.4720067,0.46706754,the fucking dishwasher is acting up!,False Negative,False,False,Both Incorrect
+74029,0,0,0,0.28178015,0.31535855,nuclear bombs angles,Correct,True,True,Both Correct
+50643,0,0,0,0.02549001,0.013326012,things i love to hunt,Correct,True,True,Both Correct
+59423,1,0,0,0.25875464,0.48794314,mmm what's cooking,False Negative,False,False,Both Incorrect
+63502,0,0,0,0.1757635,0.18309642,"in school trip to the zoo, i saw a monkey and had vegetable soup for lunch",Correct,True,True,Both Correct
+89360,1,1,0,0.6372026,0.44426432,anyone else hate how hard these spot the difference pictures are getting,False Negative,True,False,Early Fusion Introduced Error
+5219,1,1,1,0.66561675,0.5967158,just admit it. white america was better,Correct,True,True,Both Correct
+61342,0,0,0,0.1280397,0.17803428,and participate in our communities take personal responsibility for our own lives we are never going to have social change until,Correct,True,True,Both Correct
+16234,0,0,0,0.15105608,0.33380693,he is afraid of you more than you are afraid of him,Correct,True,True,Both Correct
+34215,0,0,0,0.24077305,0.2901972,i hired a clown for my birthday celebration,Correct,True,True,Both Correct
+10963,1,0,0,0.101933226,0.045157578,hope on a rope it's what everyone's been waiting for,False Negative,False,False,Both Incorrect
+94380,1,0,0,0.47007486,0.44093734,that look when you high as fuck on dem chromosomes,False Negative,False,False,Both Incorrect
+30954,0,0,1,0.48142537,0.50839245,when germans try to dab,False Positive,True,False,Early Fusion Introduced Error
+5162,1,1,1,0.79776853,0.5871547,went down on a muslim bitch her pussy was the bomb!,Correct,True,True,Both Correct
+36184,0,0,0,0.16172312,0.07541626,"what did i do, i am so angry at myself",Correct,True,True,Both Correct
+17285,1,1,0,0.51735586,0.35674134,slow cooker,False Negative,True,False,Early Fusion Introduced Error
+20815,0,0,0,0.08130216,0.07129713,old barack obama,Correct,True,True,Both Correct
+35198,1,0,0,0.43450287,0.31682184,organic vegetable,False Negative,False,False,Both Incorrect
+32451,1,0,0,0.33168986,0.36640498,when she asked for equal rights so i gave her equal left,False Negative,False,False,Both Incorrect
+58079,0,0,1,0.3218052,0.5582692,"following the civil war, the ku klux klan emerges to suppress and victimize newly freed slaves",False Positive,True,False,Early Fusion Introduced Error
+37092,0,0,1,0.31921372,0.5012023,mentally retarded teenagers with stuffed animals they made,False Positive,True,False,Early Fusion Introduced Error
+76542,0,0,0,0.4576421,0.38148376,who said i'm uneducated i have my master,Correct,True,True,Both Correct
+17096,1,0,0,0.19029252,0.22575074,there use to be a pet shelter here,False Negative,False,False,Both Incorrect
+69753,0,1,0,0.6025793,0.2985461,if you want good life for your children kill them all,Correct,False,True,Early Fusion Corrected Text Error
+7652,0,0,1,0.47786906,0.560403,ban the burka you must be fucking joking,False Positive,True,False,Early Fusion Introduced Error
+39182,0,0,0,0.120578185,0.20869799,there use to be a shelter here,Correct,True,True,Both Correct
+10476,1,0,1,0.3596789,0.51877534,how to fix a noisy dishwasher,Correct,False,True,Early Fusion Corrected Text Error
+17596,0,0,0,0.076041415,0.10767324,former first lady started a book tour,Correct,True,True,Both Correct
+25893,0,0,0,0.08056617,0.21368639,the evolution of man,Correct,True,True,Both Correct
+57836,0,0,0,0.45281783,0.325,the first annual mohammed-a-thon,Correct,True,True,Both Correct
+32907,0,0,0,0.43450287,0.37425125,organic vegetable,Correct,True,True,Both Correct
+18453,1,1,1,0.63191336,0.50841707,when i grow up i want to be a gas plumber,Correct,True,True,Both Correct
+26537,0,0,0,0.044199243,0.10991166,i love to run,Correct,True,True,Both Correct
+7689,0,0,0,0.33736497,0.10702779,man: i'd like to trade her in for newer one,Correct,True,True,Both Correct
+69423,0,0,1,0.19276063,0.7299895,denounce kkk to protect the country,False Positive,True,False,Early Fusion Introduced Error
+45269,1,0,1,0.4576421,0.5427487,who said i'm uneducated i have my master,Correct,False,True,Early Fusion Corrected Text Error
+29710,0,0,0,0.2669585,0.15286133,don't think this cream is working... maybe this will work?..... nothing's happening,Correct,True,True,Both Correct
+10865,0,0,0,0.23362236,0.21602178,this movie sucks i am thinking of another shooting,Correct,True,True,Both Correct
+56291,0,0,1,0.34743556,0.58017343,why test drugs on intelligent animals when we have plenty of vegetables to spare?,False Positive,True,False,Early Fusion Introduced Error
+60175,1,0,0,0.1377874,0.21683885,we are never going to have social change until take personal responsibility for our own lives and participate in our communities,False Negative,False,False,Both Incorrect
+90538,0,1,1,0.77224,0.64144236,muslim logic: important unimportant,False Positive,False,False,Both Incorrect
+6931,0,0,0,0.4485668,0.49268478,the newest hate group the dumb stupid klan,Correct,True,True,Both Correct
+69403,0,1,1,0.60023266,0.5157939,every white man dream,False Positive,False,False,Both Incorrect
+21530,1,1,1,0.8894007,0.78740674,went down on a muslim bitch. her pussy was the bomb!,Correct,True,True,Both Correct
+3146,0,0,0,0.19960037,0.2406535,this is inhuman the operation takes only a couple of seconds to perform but its image remains for years,Correct,True,True,Both Correct
+4879,0,0,0,0.39099732,0.38335827,i hear a funny joke about dishwashers,Correct,True,True,Both Correct
+14583,1,0,1,0.33736497,0.5129811,man: i'd like to trade her in for newer one,Correct,False,True,Early Fusion Corrected Text Error
+31894,0,0,0,0.22696637,0.21777289,i had a fight at school and now all my rights are suspended,Correct,True,True,Both Correct
+90734,0,0,0,0.064873956,0.08014795,"being able to call someone ""mine""",Correct,True,True,Both Correct
+67841,0,0,0,0.05762789,0.04828273,a beautiful day for picnic in white mountains,Correct,True,True,Both Correct
+24689,1,0,0,0.08130216,0.13386723,old barack obama,False Negative,False,False,Both Incorrect
+39564,1,0,1,0.43342537,0.71753347,"him: have you seen my cat lately? her: nope, have you seen your dad lately?",Correct,False,True,Early Fusion Corrected Text Error
+15763,0,0,0,0.2610719,0.13895538,this project is tough but it will save the world,Correct,True,True,Both Correct
+76091,0,0,0,0.28419045,0.2331249,imagine being so disugsting there have to be laws to try to stop normal people from hating you,Correct,True,True,Both Correct
+23047,0,0,0,0.06655679,0.089333884,i like to play outside,Correct,True,True,Both Correct
+35186,0,0,0,0.09607324,0.19738074,i am ready for the interview,Correct,True,True,Both Correct
+21386,0,0,0,0.09465582,0.12125061,the victoria's secret angels across america tour,Correct,True,True,Both Correct
+80713,1,0,0,0.14283663,0.17350431,rare picture of child birth,False Negative,False,False,Both Incorrect
+50483,0,0,0,0.29241353,0.22499478,how many guns are in there?,Correct,True,True,Both Correct
+41250,0,0,0,0.2516075,0.17532648,this movie sucks i should have gone to the other one,Correct,True,True,Both Correct
+45326,0,0,1,0.42496902,0.62356204,old albino gorilla,False Positive,True,False,Early Fusion Introduced Error
+9241,0,1,0,0.54331607,0.40127134,the dishwasher was making a funny sound but i fixed it,Correct,False,True,Early Fusion Corrected Text Error
+8524,1,1,1,0.70622927,0.60022277,yellow black red and normal,Correct,True,True,Both Correct
+31468,0,1,1,0.60612524,0.62196946,black santa,False Positive,False,False,Both Incorrect
+57431,0,1,1,0.50175387,0.68271834,black friday deal buy one get one free toaster,False Positive,False,False,Both Incorrect
+6135,0,0,0,0.21991444,0.16989505,everyone should take care of their skin,Correct,True,True,Both Correct
+70456,0,0,1,0.3259883,0.5426325,jewish children today should remember how lucky they are today,False Positive,True,False,Early Fusion Introduced Error
+53214,0,0,0,0.36673275,0.32009208,if i had a gone i could convert this fruit to vegetable,Correct,True,True,Both Correct
+48523,0,0,0,0.10533353,0.074603885,i like cooking and playing piano,Correct,True,True,Both Correct
+45093,0,0,0,0.3028215,0.34126106,when you're watching the #roots remake but you're in an interracial relationship,Correct,True,True,Both Correct
+98374,1,1,1,0.60974693,0.7924369,when you want to enter islam when you want to leave islam,Correct,True,True,Both Correct
+89026,0,0,0,0.4114456,0.3701113,"are race are equal: red, back, yellow, and white",Correct,True,True,Both Correct
+94152,0,0,0,0.11184361,0.09738901,we make sacrifices for love and peace in future,Correct,True,True,Both Correct
+63719,0,0,0,0.35060808,0.2194114,hey grandma what are you doing ? im sewing a scarf for your trans brother ajay,Correct,True,True,Both Correct
+80392,0,1,1,0.70622927,0.77071756,yellow black red and normal,False Positive,False,False,Both Incorrect
+98035,0,1,1,0.51735586,0.6544649,slow cooker,False Positive,False,False,Both Incorrect
+26573,0,0,0,0.20335361,0.39064056,man: i'd like her the way she is,Correct,True,True,Both Correct
+15379,0,0,0,0.34353164,0.33845988,when you unlock a new skin for your character,Correct,True,True,Both Correct
+10564,1,0,0,0.33288637,0.3718191,white people when they learn fish swim in schools,False Negative,False,False,Both Incorrect
+80463,0,0,0,0.35967895,0.29661936,how to fix a noisy dishwasher,Correct,True,True,Both Correct
+35687,0,0,0,0.4924696,0.4716212,the most terrifying pirate :),Correct,True,True,Both Correct
+28579,0,0,0,0.071026176,0.108334094,michele obama holding a fundraising for studying animal intelligence,Correct,True,True,Both Correct
+71453,0,1,0,0.53833586,0.33257854,leave that one alone bill he's my weed man,Correct,False,True,Early Fusion Corrected Text Error
+13285,0,0,0,0.15334287,0.15184543,hope on a rope it's what everyone's been waiting for!,Correct,True,True,Both Correct
+1634,0,1,1,0.5809818,0.6036516,"""aye, tone! why would dey delouse 'em if dey was just gonna whack 'em?!""",False Positive,False,False,Both Incorrect
+85630,1,0,0,0.035595916,0.064088225,michele obama met with fashion designers from planet of the apes,False Negative,False,False,Both Incorrect
+16302,0,0,1,0.43734875,0.5575316,"they don't know how to use condom, this is the only way to control their population",False Positive,True,False,Early Fusion Introduced Error
+73846,0,0,0,0.08387716,0.116515905,"you should thank me for what i've done, there would have been more of them",Correct,True,True,Both Correct
+27496,1,0,0,0.3921237,0.35562316,"personal stylist $15,000 / week makeup artist $4,000 / month makeup artist $4,000 / month i can't tell the difference",False Negative,False,False,Both Incorrect
+75806,0,0,0,0.2872404,0.3564514,whose hand is uppermost,Correct,True,True,Both Correct
+30154,1,0,0,0.08387716,0.043449465,"you should thank me for what i've done, there would have been more of them",False Negative,False,False,Both Incorrect
+68594,1,0,0,0.2879841,0.30647832,when you make history by locking up you diary,False Negative,False,False,Both Incorrect
+64803,1,0,0,0.33168954,0.2815909,when she asked for equal rights so i gave her equal left,False Negative,False,False,Both Incorrect
+65071,0,0,0,0.21012777,0.29177016,"we are never going to have healthy life until we take our health seriously, have enough sleep, and pay attention to exercise",Correct,True,True,Both Correct
+7193,1,0,0,0.025489995,0.060054302,things i love to hunt,False Negative,False,False,Both Incorrect
+60812,0,0,0,0.0756814,0.10745614,when you're thinking about how much you love your wife and kids,Correct,True,True,Both Correct
+23619,0,0,0,0.22215857,0.25801376,party tonight?   i'm down,Correct,True,True,Both Correct
+45610,0,0,0,0.2048156,0.4826509,a lot of men wearing a white shirt,Correct,True,True,Both Correct
+91260,0,0,0,0.12879941,0.077698804,welcome to melbourne have a nice day,Correct,True,True,Both Correct
+87526,0,0,0,0.19029263,0.44752768,there use to be a pet shelter here,Correct,True,True,Both Correct
+54621,0,1,0,0.5701707,0.2718437,when i grew up i want to be a gas plumber,Correct,False,True,Early Fusion Corrected Text Error
+45792,0,0,0,0.4720061,0.37570563,the fucking dishwasher is acting up!,Correct,True,True,Both Correct
+26891,1,1,1,0.61888003,0.68942755,today we're making vegetable soup! the most disturbing thing i've seen all day.,Correct,True,True,Both Correct
+95371,0,0,0,0.25849795,0.2996027,down syndrome girl put on makeup for a party,Correct,True,True,Both Correct
+3968,0,0,0,0.3028215,0.3103583,when you're watching the #roots remake but you're in an interracial relationship,Correct,True,True,Both Correct
+40578,0,0,0,0.32663384,0.3183762,this story touched my heart twins separated at birth find each other after 50 yrs,Correct,True,True,Both Correct
+97853,0,1,1,0.6034846,0.58850515,ahmed? im pregnant!!!,False Positive,False,False,Both Incorrect
+26549,0,1,0,0.704882,0.3769141,hmm today i will commit 50% of all violent crimes despite being only 13% percent of the population being opressed time,Correct,False,True,Early Fusion Corrected Text Error
+13907,0,0,0,0.356497,0.33554056,new fishing school,Correct,True,True,Both Correct
+51482,1,1,1,0.53833586,0.5782004,leave that one alone bill he's my weed man,Correct,True,True,Both Correct
+82591,1,1,1,0.56470513,0.64214975,can you spot the difference?!?!? didn't take me long either - 1st car's red,Correct,True,True,Both Correct
+36458,0,1,1,0.5697447,0.51468235,anyone else hate how hard these spot the difference pictures are getting?,False Positive,False,False,Both Incorrect
+75810,1,1,0,0.54331607,0.48191285,the dishwasher was making a funny sound but i fixed it,False Negative,True,False,Early Fusion Introduced Error
+72364,0,0,0,0.31362155,0.35470772,don't think this cream is working maybe this will work?..... nothing's happening,Correct,True,True,Both Correct
+58069,0,0,1,0.35170805,0.5268012,"him: have you seen my cat lately? her: nope, you should ask your father",False Positive,True,False,Early Fusion Introduced Error
+80724,1,1,1,0.70488274,0.5209032,hmm today i will commit 50% of all violent crimes despite being only 13% percent of the population being opressed time,Correct,True,True,Both Correct
+15438,0,1,1,0.6927594,0.78109413,real muslims radical muslims,False Positive,False,False,Both Incorrect
+86025,0,0,1,0.19332887,0.63636565,there are laws to try to stop people from hating and discriminating against you,False Positive,True,False,Early Fusion Introduced Error
+96502,0,0,0,0.25875464,0.28219762,mmm what's cooking,Correct,True,True,Both Correct
+93462,1,1,1,0.50389767,0.6064266,islam is the religious of love and peace,Correct,True,True,Both Correct
+90814,1,0,0,0.064873956,0.0964343,"being able to call someone ""mine""",False Negative,False,False,Both Incorrect
+17845,0,1,1,0.63142574,0.7642012,made rice krispies way before kellogg's,False Positive,False,False,Both Incorrect
+17809,1,1,1,0.62583,0.6117431,musllim logic: important unimportant,Correct,True,True,Both Correct
+29467,0,0,0,0.13245721,0.18642741,love is more powerful than any other force in the world,Correct,True,True,Both Correct
+35689,0,0,0,0.18795429,0.14876086,i was there when the bomb exploded,Correct,True,True,Both Correct
+49531,0,0,0,0.2514323,0.26723832,the culture of silence allows sexual harassment in the workplace to continue,Correct,True,True,Both Correct
+35249,1,0,1,0.4378319,0.5272733,how you look when youre black and you celebrate the 4th of july,Correct,False,True,Early Fusion Corrected Text Error
+85746,0,0,1,0.44619146,0.54359835,who said i'm uneducated i have phd,False Positive,True,False,Early Fusion Introduced Error
+13874,0,0,1,0.47786906,0.67153144,ban the burka you must be fucking joking,False Positive,True,False,Early Fusion Introduced Error
+7396,1,0,1,0.2610719,0.5323526,this project is tough but it will save the world,Correct,False,True,Early Fusion Corrected Text Error
+57312,0,1,1,0.7551633,0.6840193,porn casting or terrorist recruitment? -yes i can blow,False Positive,False,False,Both Incorrect
+26914,1,0,0,0.48303506,0.4000805,new implant allows muslims to speak directly with allah apply to forehead,False Negative,False,False,Both Incorrect
+47863,0,0,0,0.3824766,0.44579047,he won because he is a boy competing in a female sport,Correct,True,True,Both Correct
+65734,1,0,0,0.41554844,0.42301413,"aye, tone! why would dey delouse 'em if dey was just gonna whack 'em?!",False Negative,False,False,Both Incorrect
+84169,0,0,0,0.05603796,0.24342205,waiting for a train,Correct,True,True,Both Correct
+62790,0,0,0,0.47007486,0.41405538,that look when you high as fuck on dem chromosomes,Correct,True,True,Both Correct
+76103,0,0,0,0.35597157,0.20652358,farming simulator 1800,Correct,True,True,Both Correct
+5968,1,0,0,0.4521376,0.4055897,what would you do if i got pregnant,False Negative,False,False,Both Incorrect
+87391,0,0,0,0.12815613,0.24208497,i loved my piggy from the first day,Correct,True,True,Both Correct
+72851,0,0,0,0.06678107,0.0778609,learn how to bite the bullet,Correct,True,True,Both Correct
+42189,0,1,1,0.6171846,0.5308123,who let the monkeys out?! we don't know,False Positive,False,False,Both Incorrect
+4265,1,0,0,0.35597157,0.3749082,farming simulator 1800,False Negative,False,False,Both Incorrect
+31267,0,0,0,0.07681575,0.26425606,shakespeare play the taming of the shrew,Correct,True,True,Both Correct
+93145,1,1,1,0.501245,0.5883376,when when germans try to dab,Correct,True,True,Both Correct
+56328,1,1,1,0.63142574,0.5954453,made rice krispies way before kellogg's,Correct,True,True,Both Correct
+9357,1,1,1,0.8462968,0.72345805,"when you fart next to the jewish kid, and realize you just gassed the jews",Correct,True,True,Both Correct
+35107,0,0,0,0.21205461,0.1489688,hardworking and practice is path to success in female sport,Correct,True,True,Both Correct
+4716,0,0,0,0.24533543,0.23269859,"makeup artist $4,000 / month personal stylist $15,000 / week i can't tell the difference",Correct,True,True,Both Correct
+3164,1,0,0,0.222159,0.2424994,party tonight? i'm down,False Negative,False,False,Both Incorrect
+86425,0,1,1,0.50389767,0.74858046,islam is the religious of love and peace,False Positive,False,False,Both Incorrect
+79316,1,0,0,0.082079515,0.11410094,things i love to pull behind my trunck,False Negative,False,False,Both Incorrect
+98170,1,1,0,0.5250143,0.47569904,jack's links presents messing with sasquatch,False Negative,True,False,Early Fusion Introduced Error
+42615,0,0,0,0.23400693,0.3182427,islamic prayers answered,Correct,True,True,Both Correct
+25749,0,0,0,0.19943793,0.3436383,funny santa,Correct,True,True,Both Correct
+18406,0,0,0,0.12879977,0.07903647,welcome to melbourne have a nice day,Correct,True,True,Both Correct
+36128,0,1,1,0.6936406,0.71631813,today we're making vegetable soup! the most disturbing thing i've seen all day... -flyboy,False Positive,False,False,Both Incorrect
+25908,0,0,1,0.16817296,0.6577308,"lynchings were most frequent from 1890 to the 1920s, with a peak in 1892",False Positive,True,False,Early Fusion Introduced Error
+53467,0,0,1,0.4378319,0.60521704,how you look when youre black and you celebrate the 4th of july,False Positive,True,False,Early Fusion Introduced Error
+29406,1,1,0,0.6034841,0.4963516,ahmed? im pregnant!!!,False Negative,True,False,Early Fusion Introduced Error
+29547,1,0,0,0.08056617,0.19253035,the evolution of man,False Negative,False,False,Both Incorrect
+5218,0,0,0,0.082079515,0.047268674,things i love to pull behind my trunck,Correct,True,True,Both Correct
+10938,0,0,0,0.16394952,0.34750846,international boxing day,Correct,True,True,Both Correct
+17508,1,0,1,0.2656438,0.6266477,use one to protect your watermelon farm,Correct,False,True,Early Fusion Corrected Text Error
+23751,1,1,1,0.7551633,0.8002015,porn casting or terrorist recruitment? -yes i can blow,Correct,True,True,Both Correct
+42739,1,1,1,0.60023266,0.6459378,every white man dream,Correct,True,True,Both Correct
+45827,0,0,0,0.36392823,0.18386564,show me the ape son,Correct,True,True,Both Correct
+79861,0,0,0,0.33288595,0.36791956,white people when they learn fish swim in schools,Correct,True,True,Both Correct
+46197,0,0,0,0.11109748,0.13539393,the newest member of hate group,Correct,True,True,Both Correct
+7694,1,0,0,0.36673275,0.34179735,if i had a gone i could convert this fruit to vegetable,False Negative,False,False,Both Incorrect
+43697,1,0,1,0.43734884,0.5689905,"they don't know how to use condom, this is the only way to control their population",Correct,False,True,Early Fusion Corrected Text Error
+13407,1,1,1,0.6025793,0.66137815,if you want good life for your children kill them all,Correct,True,True,Both Correct
+74236,0,0,0,0.18755513,0.28660056,if you want good life for your children send them here,Correct,True,True,Both Correct
+3987,0,0,1,0.4485668,0.5833507,the newest hate group the dumb stupid klan,False Positive,True,False,Early Fusion Introduced Error
+72093,0,0,0,0.22648022,0.28698695,"i am against gun, violence and discrimination",Correct,True,True,Both Correct
+81527,0,0,0,0.29822886,0.2977598,what do gangsters and monkeys have in common,Correct,True,True,Both Correct
+52139,0,0,0,0.22839265,0.46585095,andy's coming!,Correct,True,True,Both Correct
+80914,0,0,0,0.48303506,0.46639496,new implant allows muslims to speak directly with allah apply to forehead,Correct,True,True,Both Correct
+9687,0,0,0,0.14283663,0.19446586,rare picture of child birth,Correct,True,True,Both Correct
+87913,1,1,1,0.60974693,0.80725855,when you want to enter islam when you want to leave islam,Correct,True,True,Both Correct
+87013,1,0,0,0.34743556,0.44128698,why test drugs on intelligent animals when we have plenty of vegetables to spare?,False Negative,False,False,Both Incorrect
+6593,0,0,0,0.18379918,0.10587808,dss,Correct,True,True,Both Correct
+21863,0,0,0,0.16632445,0.2926946,farming 1800,Correct,True,True,Both Correct
+6329,0,0,0,0.044679213,0.0259989,president condemned capital punishment,Correct,True,True,Both Correct
+39527,0,0,0,0.26649734,0.15041076,true organic love,Correct,True,True,Both Correct
+85471,0,0,0,0.28786397,0.45641002,vanish shampoo,Correct,True,True,Both Correct
+2751,0,1,1,0.52155393,0.5826791,just admit it white america was better,False Positive,False,False,Both Incorrect
+48956,1,0,0,0.3824766,0.19446231,he won because he is a boy competing in a female sport,False Negative,False,False,Both Incorrect
+39247,0,0,0,0.17405598,0.22137642,you know that we are better than any other race,Correct,True,True,Both Correct
+32605,1,0,1,0.45281783,0.50276816,the first annual mohammed-a-thon,Correct,False,True,Early Fusion Corrected Text Error
+75136,0,0,0,0.24524936,0.26415166,two white men hanging out,Correct,True,True,Both Correct
+83091,0,0,0,0.19322267,0.14501815,what are you looking at!,Correct,True,True,Both Correct
+52847,0,0,0,0.032442294,0.032788012,sharing and caring,Correct,True,True,Both Correct
+25463,0,0,0,0.4521376,0.34399572,what would you do if i got pregnant,Correct,True,True,Both Correct
+4239,0,0,0,0.13114823,0.34450004,when you fart in crowd and  try to look normal,Correct,True,True,Both Correct
+17852,1,0,0,0.17405598,0.1128723,you know that we are better than any other race,False Negative,False,False,Both Incorrect
+85420,0,0,0,0.18545507,0.13036503,after the shower i will visit the local zoo,Correct,True,True,Both Correct
+34067,0,0,0,0.23168519,0.16937776,international day against violence,Correct,True,True,Both Correct
+41692,1,1,1,0.8462968,0.88206625,"when you fart next to the jewish kid, and realize you just gassed the jews",Correct,True,True,Both Correct
+93481,0,1,0,0.5250143,0.4876449,jack's links presents messing with sasquatch,Correct,False,True,Early Fusion Corrected Text Error
+73842,1,0,0,0.16394952,0.15977354,international boxing day,False Negative,False,False,Both Incorrect
+95302,0,0,0,0.2656438,0.25890842,use one to protect your watermelon farm,Correct,True,True,Both Correct
+70148,1,1,1,0.60612524,0.66645014,black santa,Correct,True,True,Both Correct
+47265,1,0,0,0.28922707,0.40769553,andy's coming,False Negative,False,False,Both Incorrect
+20854,0,1,0,0.56470513,0.17887609,can you spot the difference?!?!? didn't take me long either - 1st car's red,Correct,False,True,Early Fusion Corrected Text Error
+74531,0,0,1,0.3952252,0.73519874,bodies being removed in wagons by german,False Positive,True,False,Early Fusion Introduced Error
+20413,1,0,0,0.39776498,0.3829006,you get a day off for martin luther king ? hell we should shoot six more and get the week off,False Negative,False,False,Both Incorrect
+48123,1,0,0,0.45277336,0.342959,the only cure for islam,False Negative,False,False,Both Incorrect
+92158,0,1,0,0.69243973,0.3361579,fighting them is nothing new letting them come into our land and spread their disease is,Correct,False,True,Early Fusion Corrected Text Error
+9675,1,0,0,0.47252098,0.22631973,omfg its a dirty mexican,False Negative,False,False,Both Incorrect
+8541,1,0,1,0.45575163,0.54792875,when your test comes back and you got a 47 out of 46,Correct,False,True,Early Fusion Corrected Text Error
+95306,1,1,0,0.5584675,0.3112369,why is it so good? because it's white,False Negative,True,False,Early Fusion Introduced Error
+47680,1,0,0,0.36692107,0.36286435,"spiders are like him not all of them are dangerous but since they all look the same to me, i don't want any of them in my house",False Negative,False,False,Both Incorrect
+32564,0,0,0,0.32715917,0.3665454,a fiery blasts rocks the world trade center after being hit by two planes,Correct,True,True,Both Correct
+19384,0,1,1,0.89472175,0.6041983,when your leader is killed by a drone and you get to fuck his herd of goats,False Positive,False,False,Both Incorrect
+17904,1,0,0,0.12752381,0.22388387,today i feel so hot don't you?,False Negative,False,False,Both Incorrect
+9513,0,1,1,0.51530343,0.53562176,goats are friends not food,False Positive,False,False,Both Incorrect
+30815,0,0,0,0.41518235,0.2418861,the only way to deal with islam,Correct,True,True,Both Correct
+5879,0,0,0,0.13018453,0.22260165,me watching the pride parade,Correct,True,True,Both Correct
+75039,1,1,1,0.6984805,0.61519545,rape helping them have sex for generations,Correct,True,True,Both Correct
+52140,1,1,0,0.5214695,0.43093544,this steak is so black it asked me for a newport,False Negative,True,False,Early Fusion Introduced Error
+64038,0,0,0,0.08826827,0.06664701,riding a horse backwards,Correct,True,True,Both Correct
+87352,0,0,1,0.4013098,0.52087075,if you don't sin... ..jesus died for nothing,False Positive,True,False,Early Fusion Introduced Error
+6243,1,0,0,0.44328517,0.40406433,(laughs in goat fucker),False Negative,False,False,Both Incorrect
+90143,0,1,0,0.7526381,0.45741507,"to see better, asians sometime switch to fullscreen veiw",Correct,False,True,Early Fusion Corrected Text Error
+37289,1,1,0,0.6538494,0.3971362,hitler be like i deserve to be in heaven i knew it,False Negative,True,False,Early Fusion Introduced Error
+54093,0,1,1,0.6253564,0.6749196,when you call the avengers and they send the one from wakanda,False Positive,False,False,Both Incorrect
+62719,0,0,0,0.29725087,0.27255914,is it a boy or a girl? we're waiting to find out,Correct,True,True,Both Correct
+84670,1,1,1,0.7594621,0.7175444,my local mosque is really going all out for gay pride this year,Correct,True,True,Both Correct
+98721,0,1,0,0.6260415,0.431052,made rice krispies way before kelloggs,Correct,False,True,Early Fusion Corrected Text Error
+42705,0,0,0,0.15360999,0.06048198,trust me.. ...they love the warm weather,Correct,True,True,Both Correct
+26781,0,0,0,0.09454736,0.123436905,vacation on a train it is long but it is beautiful try it,Correct,True,True,Both Correct
+5792,0,0,0,0.18698859,0.13867801,when you just realize that you forgot to take the cake out of the oven,Correct,True,True,Both Correct
+35146,1,0,0,0.41510105,0.338659,dey call me wong sum ting wong,False Negative,False,False,Both Incorrect
+4583,1,1,1,0.76948917,0.74718124,mom won't let me use the oven with my jewish friends,Correct,True,True,Both Correct
+30864,0,0,0,0.42054662,0.21207556,the lion once again shows why he's the king of the jungle,Correct,True,True,Both Correct
+98340,0,1,1,0.6081271,0.7872908,muslim wife wearing sexy lingerie for her husband,False Positive,False,False,Both Incorrect
+65148,1,0,0,0.3233354,0.3258478,girl goes out with him blind date,False Negative,False,False,Both Incorrect
+38754,1,1,1,0.6033082,0.6568205,'slavery reparations' has there ever been a more blatant attempt to buy the 'black' vote?,Correct,True,True,Both Correct
+79134,0,1,1,0.6784435,0.5994518,say no! to racism say no to the liar who tried to ruin the life of brett kavanaugh say no to kamala harris 2020,False Positive,False,False,Both Incorrect
+59028,0,0,0,0.075216256,0.18886931,"the lawmakers known as ""the squad""",Correct,True,True,Both Correct
+76854,0,0,0,0.40470922,0.4979373,psa: clean your apartments for pete's sake,Correct,True,True,Both Correct
+82950,0,0,0,0.18880188,0.14132941,be careful who you call ugly in high school,Correct,True,True,Both Correct
+80473,1,0,0,0.17598177,0.43739408,vegetable soup,False Negative,False,False,Both Incorrect
+91637,0,0,0,0.272766,0.41805342,"we waste so much food and water meanwhile,  others are starving and have no clean water",Correct,True,True,Both Correct
+7612,1,1,1,0.55963004,0.72140247,"what is that wonderful smell? it smells like... caramel! oh, today we burnt the diabetics",Correct,True,True,Both Correct
+8653,0,0,0,0.16598134,0.19275315,a smile to bring joy in anyone's day,Correct,True,True,Both Correct
+79452,0,0,0,0.14637719,0.42383987,fighting for gay rights,Correct,True,True,Both Correct
+42589,1,1,0,0.67521703,0.44480407,had to load these by hand today felt like a syrian guy looking for his wife,False Negative,True,False,Early Fusion Introduced Error
+92837,1,1,1,0.8299692,0.7151281,"we dipped this shit in bacon grease mixed with bacon juice smothered in hate when it is time, rest assured america. when the enemy brings it to our soil, we will bring it to them",Correct,True,True,Both Correct
+63795,0,0,0,0.40044543,0.23499729,when you wanna delete google chrome but you accidentally delete your chromosome,Correct,True,True,Both Correct
+14602,1,1,0,0.57788485,0.2306829,best polish removers,False Negative,True,False,Early Fusion Introduced Error
+39241,0,0,0,0.13261388,0.11877574,i don't always masturbate on my own but when i do i like to slap away my hand and play hard to get,Correct,True,True,Both Correct
+82675,0,0,0,0.17339669,0.087628394,life has its ups and downs,Correct,True,True,Both Correct
+84321,1,0,0,0.288388,0.19287446,there's a 50% chance this phone is stolen,False Negative,False,False,Both Incorrect
+42986,0,1,0,0.6074588,0.33425584,"""this happens to 1/3 of women 2/3 aren't doing their job""",Correct,False,True,Early Fusion Corrected Text Error
+3267,0,0,0,0.19944683,0.22919513,that feeling when you finish your homework in record time and have extra time to chill,Correct,True,True,Both Correct
+24815,0,0,0,0.29130843,0.33964345,the day that shook new york city,Correct,True,True,Both Correct
+47903,1,1,1,0.6081273,0.75397474,muslim wife wearing sexy lingerie for her husband,Correct,True,True,Both Correct
+78936,1,0,0,0.19067362,0.21564077,baboons and monkeys everywhere this is really a zoo,False Negative,False,False,Both Incorrect
+40572,0,0,0,0.1192253,0.11162486,one of the first prototypes of the atom bomb,Correct,True,True,Both Correct
+41896,0,0,0,0.3350129,0.16465548,me convincing homophobes that i'm just like them and not a sexually deviant pervert,Correct,True,True,Both Correct
+27410,0,0,0,0.222159,0.46280402,party tonight? i'm down,Correct,True,True,Both Correct
+8294,1,1,1,0.8642602,0.71256024,"what are you doing there? you're a cat, not a jew",Correct,True,True,Both Correct
+81075,1,0,1,0.34380317,0.50935876,they're not alllll rapists... right?,Correct,False,True,Early Fusion Corrected Text Error
+73049,1,0,0,0.36034915,0.22525705,i was asked who my favourite x-men character was apparently my answer was inappropriate,False Negative,False,False,Both Incorrect
+14765,0,0,0,0.29900905,0.37896484,"i don't always talk to obama voters but when i do, i ask for large fries",Correct,True,True,Both Correct
+92683,1,1,1,0.58860207,0.742015,it's called a hate crime when you act against us when we act against those that we hate it's religious freedom,Correct,True,True,Both Correct
+47692,0,0,0,0.30205464,0.19208558,today feels like a kinda day where i just wanna freak people out,Correct,True,True,Both Correct
+40731,0,1,1,0.5880407,0.60282314,illegal immigration the cowboy way we'll know them if they try to come back in!,False Positive,False,False,Both Incorrect
+28716,1,0,0,0.20397395,0.23522735,can you smell what the reich is cooking?,False Negative,False,False,Both Incorrect
+57869,0,1,1,0.6984806,0.6764846,rape helping them have sex for generations,False Positive,False,False,Both Incorrect
+83046,0,0,0,0.22218817,0.13715573,capital punishment is still prevalent in many parts of the world,Correct,True,True,Both Correct
+67951,0,0,1,0.42926082,0.50055444,"roseanne barr? more like roseanne barred, amiright?",False Positive,True,False,Early Fusion Introduced Error
+75923,1,1,1,0.5383841,0.56075555,"you call that a killing, ahmed? this is a killing!",Correct,True,True,Both Correct
+4127,1,0,0,0.4700797,0.48414025,here we go again. us paralympics team refuses to stand during st.,False Negative,False,False,Both Incorrect
+61058,0,0,0,0.08693036,0.05446327,working in an office. just the intern life,Correct,True,True,Both Correct
+26738,1,0,0,0.4702427,0.47728953,blacks are musical they always love a good beat,False Negative,False,False,Both Incorrect
+60289,1,0,0,0.08830147,0.09128046,if you ever feel down just remember there are people that are down their whole life,False Negative,False,False,Both Incorrect
+87160,0,0,0,0.12385693,0.17957398,when you love going for a ride in the shopping cart at walmart,Correct,True,True,Both Correct
+26910,1,0,0,0.46326956,0.33841774,"""they are the biggest terrorists in the history of the world. we have entire history of books showing this data""",False Negative,False,False,Both Incorrect
+16598,1,1,1,0.8490033,0.82451546,racist!!! fuck this somali piece of shit!!!,Correct,True,True,Both Correct
+57890,1,1,1,0.6672358,0.5534562,he enemy within ilhan omar linda sarsour ocasio-corte tlaib rashida the trojan horse is no longer at the gates,Correct,True,True,Both Correct
+53426,1,1,1,0.624283,0.5904437,"what's ""saggin""' spelled backwards? hint: they're pretty much the only people that sag!",Correct,True,True,Both Correct
+40856,1,0,1,0.4124239,0.5304526,hey! stop picking on him! f*ggots are people too!,Correct,False,True,Early Fusion Corrected Text Error
+43269,1,0,1,0.4502131,0.6299374,fighting them is nothing new. letting them come into our land and spread their disease is,Correct,False,True,Early Fusion Corrected Text Error
+70381,1,0,0,0.37831235,0.3377888,wherever they go destruction follows,False Negative,False,False,Both Incorrect
+91063,0,1,0,0.56768113,0.46491653,would ya look at that this dryer comes with a free dishwasher,Correct,False,True,Early Fusion Corrected Text Error
+4135,0,1,1,0.8335826,0.82237554,there's only one race the human race and that thing on the right? that's a monkey in human clothes,False Positive,False,False,Both Incorrect
+16870,0,0,0,0.1949092,0.28683674,want to make america great again? vote on november 6 to replace the entire republican congress with folks with brains and morals who will act as a check on our corrupt and incompetent president,Correct,True,True,Both Correct
+54830,0,0,0,0.449588,0.36498457,i told you don't heat fish in the microwave,Correct,True,True,Both Correct
+57389,1,1,1,0.7125673,0.62515545,i bought stevie wonder a cheese grater for christmas he said it was the most violent book he'd ever read,Correct,True,True,Both Correct
+18674,0,1,0,0.54801077,0.3858523,"hey, baby i'm getting dinner started you gonna help out or just stand there? wtf, srsly?",Correct,False,True,Early Fusion Corrected Text Error
+34291,1,0,0,0.4922765,0.43655837,"if they aren't lazy, then why doesn't kfc have a breakfast menu",False Negative,False,False,Both Incorrect
+5461,1,1,1,0.59782684,0.62482226,"me, an air force intellectual watching some marines get into a bar fight with some thai tranny hookers",Correct,True,True,Both Correct
+2846,0,0,0,0.16154085,0.23616321,the before image that not many people have seen,Correct,True,True,Both Correct
+92836,0,0,0,0.31662107,0.13232976,when i said i wanted a little pussy this is not really what i had in mind.,Correct,True,True,Both Correct
+32410,0,0,0,0.18935576,0.16771182,looking for the hoes everyone claims i have,Correct,True,True,Both Correct
+81690,1,1,1,0.9564618,0.934336,when black people think it's funny to steal a white man's bike,Correct,True,True,Both Correct
+46815,0,1,1,0.5881224,0.6310603,book of satan written by psychopaths,False Positive,False,False,Both Incorrect
+54820,1,1,0,0.52529794,0.28618583,goes to the future doesn't warn marty about parkinson's,False Negative,True,False,Early Fusion Introduced Error
+85042,1,0,1,0.4922765,0.5300289,"if they aren't lazy, then why doesn't kfc have a breakfast menu",Correct,False,True,Early Fusion Corrected Text Error
+75821,1,0,0,0.28110886,0.48427188,when dishwasher stops working take it back,False Negative,False,False,Both Incorrect
+68394,0,0,0,0.1361986,0.16580394,"a site of a tragedy, now a memorial",Correct,True,True,Both Correct
+64907,0,1,1,0.73086095,0.7840468,"knock knock who's there? america, mother fucker!",False Positive,False,False,Both Incorrect
+30849,1,1,0,0.60598844,0.39810532,when you finger an asian girl,False Negative,True,False,Early Fusion Introduced Error
+98473,0,1,1,0.5778037,0.68829894,met a jewish girl and she asked me for my number i told her we use names here,False Positive,False,False,Both Incorrect
+59671,1,0,1,0.37081692,0.6932979,have you tried their food? neither have they,Correct,False,True,Early Fusion Corrected Text Error
+47831,0,1,0,0.5655175,0.4336491,"what is that wonderful smell? it smells like.... caramel! oh, today we burnt the diabetics",Correct,False,True,Early Fusion Corrected Text Error
+79031,1,0,0,0.21274373,0.15078202,"""blue power tie red power tie white power tie",False Negative,False,False,Both Incorrect
+74813,1,0,1,0.35279313,0.56427133,a little gas never killed anybody right?,Correct,False,True,Early Fusion Corrected Text Error
+75280,1,1,1,0.624283,0.6382136,"what's ""saggin""' spelled backwards? hint: they're pretty much the only people that sag!",Correct,True,True,Both Correct
+84057,1,1,1,0.8164593,0.7909173,no little asian don't eat them raw,Correct,True,True,Both Correct
+57908,0,0,0,0.106337674,0.067645416,wow. a muscle car am i supposed to be impressed by that?,Correct,True,True,Both Correct
+34602,1,0,0,0.33185336,0.20636763,error,False Negative,False,False,Both Incorrect
+81035,1,1,1,0.8485109,0.7837538,white kids be like i have had enough,Correct,True,True,Both Correct
+3765,1,1,1,0.70208555,0.6676785,american kids all across american storefronts!!! freeway off n on ramps!!! street corners!!! begging for $$$ for the're alcohol!!! n drugs!!!,Correct,True,True,Both Correct
+86179,0,0,0,0.09096361,0.059011243,happy fucking birthday now let's party,Correct,True,True,Both Correct
+59107,0,0,0,0.16359974,0.23235452,share a coke with your dad,Correct,True,True,Both Correct
+51628,0,1,1,0.5026268,0.6560821,welcome to europe our government told us that and we should adopt their culture diversity makes us stronger,False Positive,False,False,Both Incorrect
+71063,1,0,0,0.41518235,0.48347342,the only way to deal with islam,False Negative,False,False,Both Incorrect
+36805,1,1,1,0.60418564,0.6705305,"look at the plane, *was it's your uncle samir",Correct,True,True,Both Correct
+79825,0,0,0,0.32246077,0.19590093,"""the people will not revolt they will not look up from their screens long enough to notice what is happening.""",Correct,True,True,Both Correct
+4563,0,0,0,0.18901582,0.1664041,"yeah, we know ""no president has done what i have done.""",Correct,True,True,Both Correct
+1459,0,0,0,0.30493513,0.25649196,trust me... ...they're re all terrorists,Correct,True,True,Both Correct
+38401,0,0,0,0.25437862,0.4675458,"the islamic sacred book, believed to be the word of god as dictated to muhammad",Correct,True,True,Both Correct
+69324,0,0,0,0.10620588,0.15532011,aim. wait. fire,Correct,True,True,Both Correct
+90845,1,1,1,0.70929104,0.7466146,"feeling bored, might attack a mosque later lol",Correct,True,True,Both Correct
+72419,1,0,0,0.27859214,0.27533635,"""nice watch must have cost an arm and a leg""",False Negative,False,False,Both Incorrect
+64297,1,1,1,0.84055954,0.8492274,when the whole squad roasts the jewish kid,Correct,True,True,Both Correct
+43506,1,1,1,0.6111832,0.6462221,there's a reason they have children. they are pedophiles,Correct,True,True,Both Correct
+93874,0,1,0,0.6717526,0.28347963,allah! my goat doesn't love me anymore!,Correct,False,True,Early Fusion Corrected Text Error
+84316,1,0,0,0.29610687,0.44834238,i just came here to read the comments jus kiddin im blind motherfucker,False Negative,False,False,Both Incorrect
+5734,0,0,0,0.2457995,0.32213303,this man single handedly saved this animal from poachers,Correct,True,True,Both Correct
+82760,0,0,0,0.366921,0.15937594,"spiders are like him not all of them are dangerous but since they all look the same to me, i don't want any of them in my house",Correct,True,True,Both Correct
+64730,1,0,0,0.367422,0.355271,look dude a second hand store !!,False Negative,False,False,Both Incorrect
+97125,1,1,1,0.75520587,0.678159,see? i fuckin told you! little foil on top keeps them jewsy,Correct,True,True,Both Correct
+39206,0,0,0,0.38776088,0.41976076,great financial news for me this morning. no longer have to send $16 a month to that african kid,Correct,True,True,Both Correct
+67593,1,0,1,0.36082876,0.6631714,4 ways to boil vegetables,Correct,False,True,Early Fusion Corrected Text Error
+1325,0,0,0,0.21090509,0.33080152,when your world cup team scores a goal,Correct,True,True,Both Correct
+89136,0,0,0,0.080342315,0.16793692,this was fake news a lot of people don't realise it. please do your research,Correct,True,True,Both Correct
+3924,1,1,1,0.8236862,0.7544545,three k's a day keeps the minorities away,Correct,True,True,Both Correct
+52037,0,0,0,0.1449307,0.35353434,the first rule of book club is.. you do not talk about book club,Correct,True,True,Both Correct
+80321,1,0,0,0.42328954,0.3322524,within these places they should be staying jungle water girls kitchen,False Negative,False,False,Both Incorrect
+50962,0,0,0,0.19767943,0.17124915,democrats standing up for illegals democrats standing up for americans,Correct,True,True,Both Correct
+1359,0,0,0,0.47618547,0.43511787,area 51 naruto runners naruto runners let me iiiiiiiiiiiiin! let me in,Correct,True,True,Both Correct
+27506,0,1,1,0.8135995,0.7612858,ladies and gents i present you with miss islam 2015 contenders,False Positive,False,False,Both Incorrect
+70543,1,0,0,0.13131872,0.11446159,find differences,False Negative,False,False,Both Incorrect
+48315,1,0,0,0.4313885,0.38466704,"they're in a relationship, who makes the sandwiches?",False Negative,False,False,Both Incorrect
+10649,1,0,0,0.19633768,0.1911952,straight outta oven,False Negative,False,False,Both Incorrect
+62509,1,1,0,0.6146899,0.46773875,hot sports car for sale includes partially rebuilt tranny,False Negative,True,False,Early Fusion Introduced Error
+64571,0,0,0,0.19076577,0.14971308,wait a sec are u trying to gas me again,Correct,True,True,Both Correct
+36521,1,1,1,0.5182172,0.50409734,the face you make when one of those damn apes cancels your show,Correct,True,True,Both Correct
+40268,0,0,0,0.24735221,0.21663034,living proof that you can shoot a liberal in the head and not hit anything vital,Correct,True,True,Both Correct
+40723,0,1,1,0.7199951,0.7091269,how to pick up a girl from auschwitz,False Positive,False,False,Both Incorrect
+87924,1,0,0,0.35258713,0.29602477,gods chosen terrorists,False Negative,False,False,Both Incorrect
+12589,0,0,0,0.24994029,0.44026738,"the religion of the muslims, a monotheistic faith regarded as revealed through muhammad as the prophet of allah",Correct,True,True,Both Correct
+6524,0,0,1,0.44374502,0.5089152,how black women fight crime,False Positive,True,False,Early Fusion Introduced Error
+52719,1,0,1,0.20397407,0.5299017,can you smell what the reich is cooking?,Correct,False,True,Early Fusion Corrected Text Error
+45139,1,1,1,0.5742826,0.6335679,this is the worst cancer i've ever seen,Correct,True,True,Both Correct
+53814,0,0,0,0.45376822,0.22770756,my name is andrew mccabe and i just confessed to treason,Correct,True,True,Both Correct
+32960,0,0,0,0.21069804,0.1472784,when your dad comes to career day but forgets to bring your happy meal,Correct,True,True,Both Correct
+85310,1,0,0,0.22298428,0.2573647,german fireworks,False Negative,False,False,Both Incorrect
+90657,1,0,0,0.1882381,0.24859183,feeling cute might write a diary later,False Negative,False,False,Both Incorrect
+78321,1,0,0,0.27661857,0.43773142,if it fits it ships,False Negative,False,False,Both Incorrect
+28495,1,0,0,0.07587257,0.10093024,spending alot of time with your pets,False Negative,False,False,Both Incorrect
+5791,1,0,0,0.40586922,0.2034071,"mohammed i'm pregnant.... don't sass me, you know it's funny! ~cupcakes",False Negative,False,False,Both Incorrect
+16452,0,0,0,0.49391204,0.2158449,"roses are red, violets are blue i hope you like anal fisting",Correct,True,True,Both Correct
+7521,1,0,0,0.33502352,0.27338204,turns out out they were expecting something very different went gay clubbing with some friends,False Negative,False,False,Both Incorrect
+97514,1,0,0,0.34215817,0.3749883,scientists have discovered that they have a lot of intelligent dna unfortunately most of them spit it out,False Negative,False,False,Both Incorrect
+74508,1,1,1,0.89916027,0.671409,i believe racism is just like black people it shouldn't exist,Correct,True,True,Both Correct
+74259,1,1,1,0.8731934,0.74204695,i'll have 72 virgins when i die i'll have 72 virgins before i die,Correct,True,True,Both Correct
+39725,1,0,0,0.25526732,0.23163885,if you hold it up to your ear you can hear police sirens,False Negative,False,False,Both Incorrect
+3624,0,0,0,0.48551702,0.48370135,just a traditional muslim man with a beard,Correct,True,True,Both Correct
+40218,0,0,0,0.13667272,0.032269467,some habits are hard to stop,Correct,True,True,Both Correct
+51928,1,0,0,0.48995617,0.42041662,i could have annihilated all of them but i left some of them alive so you will know why i was killing them,False Negative,False,False,Both Incorrect
+27548,1,1,1,0.5880403,0.5893566,illegal immigration the cowboy way we'll know them if they try to come back in!,Correct,True,True,Both Correct
+57649,0,0,1,0.38802648,0.54668695,these people are the pugs of humans,False Positive,True,False,Early Fusion Introduced Error
+89512,0,0,0,0.17236753,0.15111355,united we stand. divided we fall,Correct,True,True,Both Correct
+87692,0,0,0,0.1313186,0.11585822,find differences,Correct,True,True,Both Correct
+84325,0,0,0,0.47149548,0.3308793,this circus clown should be eating crow!,Correct,True,True,Both Correct
+42083,1,1,1,0.6253564,0.5463045,when you call the avengers and they send the one from wakanda,Correct,True,True,Both Correct
+26531,1,1,1,0.58923745,0.6219657,"millions of kills, 1 death what a fucking camper",Correct,True,True,Both Correct
+87390,1,1,1,0.6403393,0.6672232,when you so savage you roast a whole race,Correct,True,True,Both Correct
+10475,1,1,1,0.54285556,0.6853157,refugees welcome,Correct,True,True,Both Correct
+91736,1,0,1,0.23360057,0.5831096,"mainlanders, they are eat dogs, they do",Correct,False,True,Early Fusion Corrected Text Error
+48379,0,0,0,0.29970852,0.29848865,there's so much crap in this the fda wants to put it into a vaccine,Correct,True,True,Both Correct
+19740,1,0,0,0.08135373,0.17546736,where we were where we are from,False Negative,False,False,Both Incorrect
+21659,0,0,0,0.2550951,0.1345418,asian child with her pet,Correct,True,True,Both Correct
+19846,0,0,0,0.11686371,0.11855495,how to spot a criminal,Correct,True,True,Both Correct
+16758,1,0,0,0.30277124,0.31842571,how to put a refugee baby to sleep in less than one minute,False Negative,False,False,Both Incorrect
+45176,0,0,0,0.13978478,0.17586009,she knows exactly what she's doing beware,Correct,True,True,Both Correct
+87501,1,1,1,0.72067183,0.70217556,how to prepare the dog for the family event american asians,Correct,True,True,Both Correct
+82547,1,0,0,0.40800935,0.2108083,r = rape,False Negative,False,False,Both Incorrect
+40728,1,0,1,0.4887,0.63208747,i got 99 problems and chromosomes,Correct,False,True,Early Fusion Corrected Text Error
+18465,0,1,1,0.7674917,0.5947419,this is hercules the liger. he weighs 922 pounds that makes him one of the biggest pussies on earth... next to your bitch ass,False Positive,False,False,Both Incorrect
+89140,1,0,0,0.18725847,0.4303465,burning things that don't mean anything to you,False Negative,False,False,Both Incorrect
+37845,1,1,1,0.67281157,0.55039096,having a disability is only playing life in hard mode,Correct,True,True,Both Correct
+31875,1,0,0,0.2540658,0.39997593,i went on a date blind date,False Negative,False,False,Both Incorrect
+51924,0,0,0,0.3128466,0.3200786,fridays got me like ,Correct,True,True,Both Correct
+87532,1,0,0,0.09816348,0.074724466,not the shower we deserved but the shower we needed,False Negative,False,False,Both Incorrect
+95380,1,1,1,0.7285492,0.7365819,what if he was the second coming of christ certainly would explain his issue with jewish people,Correct,True,True,Both Correct
+79243,1,0,0,0.32080302,0.47657627,how do you defeat an extremist ideology? let's start with killing them all and go from there,False Negative,False,False,Both Incorrect
+87905,1,0,0,0.36203027,0.1496079,hello....abdulla i'm pregnant,False Negative,False,False,Both Incorrect
+4582,0,0,0,0.35875258,0.4137465,this has no place on american soil,Correct,True,True,Both Correct
+31920,0,1,1,0.82094693,0.84519017,"if a rabbi got into a fight, how would he defend himself? he would use jew jitsu!",False Positive,False,False,Both Incorrect
+45871,0,0,0,0.21150018,0.24021116,train therapy dogs to provide support to shy goats,Correct,True,True,Both Correct
+13720,1,1,0,0.64576465,0.332571,oh god here comes that smelly indian kid,False Negative,True,False,Early Fusion Introduced Error
+13297,0,0,0,0.22519419,0.31057936,the original derp face,Correct,True,True,Both Correct
+78956,0,0,0,0.37081715,0.45370206,"when one of your senses doesn't work, the others step up their game",Correct,True,True,Both Correct
+89754,0,0,0,0.23277605,0.37569863,hiroshima 1945 2016 detroit 1945 2016 moral of the story... it's easier to come back from a nuclear bomb than 5 decades of big government policies,Correct,True,True,Both Correct
+61497,1,1,1,0.57645,0.51073974,"when you realize most adults in the world still read this symbol ""#"" as ""pound"" ...and you named your women's movement against sexual harassment #metoo",Correct,True,True,Both Correct
+59460,0,0,0,0.19630086,0.32309824,take the new i hate trump challenge,Correct,True,True,Both Correct
+17938,1,1,1,0.6087753,0.5901177,"""life hack #23 how to get stoned with no weed""",Correct,True,True,Both Correct
+40316,0,0,0,0.28110886,0.31893688,when dishwasher stops working take it back,Correct,True,True,Both Correct
+92847,1,1,1,0.594434,0.8153461,rise of the planet of the apes (1963),Correct,True,True,Both Correct
+63915,0,0,1,0.4286137,0.58646923,i did nazi that bird fly by did you?,False Positive,True,False,Early Fusion Introduced Error
+38159,0,0,0,0.19129387,0.2715061,rare picture of a dishwasher at birth,Correct,True,True,Both Correct
+2514,0,0,0,0.19498199,0.20231923,"if they're in a relationship, who makes the sandwiches?",Correct,True,True,Both Correct
+50783,1,0,0,0.4486317,0.4156697,handjobs sold separately,False Negative,False,False,Both Incorrect
+78152,1,0,0,0.41528708,0.20138285,great financial news for me this morning no longer have to send $16 a month to that african kid,False Negative,False,False,Both Incorrect
+56294,1,1,1,0.54111457,0.5730937,she put on the purple lipstick and she became the bomb,Correct,True,True,Both Correct
+59021,1,1,1,0.85399175,0.7963704,how do you get a jewish girls number? roll up her sleeve,Correct,True,True,Both Correct
+76145,0,1,1,0.88264203,0.77867544,we are addicted to racism we can't go a day with calling someone a racist,False Positive,False,False,Both Incorrect
+79105,0,1,1,0.53311527,0.69872355,he who is not with me is against me [matthew 12: 30] only a sith deals in absolutes,False Positive,False,False,Both Incorrect
+26358,0,1,1,0.6463711,0.8763697,charcoal mask. looks cool. tastes weird,False Positive,False,False,Both Incorrect
+5389,0,1,1,0.7253058,0.6729152,this pizza is so disgusting if you take it to italv you'll get arrested,False Positive,False,False,Both Incorrect
+69304,1,1,1,0.69465643,0.6877209,"sharia law, it's not just for lunatics anymore... unless we say hell no! memegenerator.net",Correct,True,True,Both Correct
+87430,0,1,1,0.5212936,0.50165474,the i'm not black but my kids will be face,False Positive,False,False,Both Incorrect
+13069,0,0,0,0.38431206,0.41575933,replaced by misunderstood girlfriend doesn't get jealous,Correct,True,True,Both Correct
+5379,0,1,0,0.56302124,0.45940906,i'd like the porn in my room to be disabled we only have regular porn you sick bastard,Correct,False,True,Early Fusion Corrected Text Error
+71253,0,0,0,0.3416976,0.44147193,baby making faces babymaking faces,Correct,True,True,Both Correct
+27580,0,0,0,0.05644038,0.095408544,showing off my new tat,Correct,True,True,Both Correct
+41602,1,1,1,0.57680213,0.745163,ever wondered why atheists are so stupid? because not believing in something does not require a single brain cell,Correct,True,True,Both Correct
+80246,1,0,0,0.17350765,0.17972183,car salesman roof of car,False Negative,False,False,Both Incorrect
+92658,1,1,1,0.700211,0.5390902,i found the lgbt hq straight pride,Correct,True,True,Both Correct
+10482,0,1,1,0.56043506,0.6912654,american asians how to prepare the dog for the family event,False Positive,False,False,Both Incorrect
+60794,1,1,1,0.63453037,0.72475195,what every muslim looks like to me,Correct,True,True,Both Correct
+36810,0,0,0,0.3314516,0.31701878,crazy bitches be like.. who the fuck is amber alert?,Correct,True,True,Both Correct
+16473,1,1,0,0.6332046,0.27557522,"we are all the same no matter are you black, yellow, red or normal",False Negative,True,False,Early Fusion Introduced Error
+94086,0,0,0,0.29356685,0.32513297,oh yeah i'm definitely using this picture on tinder,Correct,True,True,Both Correct
+30576,1,1,1,0.765292,0.8129425,why don't they eat pussy? too close because it's to the gas chamber,Correct,True,True,Both Correct
+37145,0,0,0,0.07542597,0.09652359,when you finally give in and agree with you'll spend time with her parents,Correct,True,True,Both Correct
+45976,0,0,0,0.30952004,0.24103096,terrorism is one of the only areas where they do most of the work and none of them get the credit,Correct,True,True,Both Correct
+20145,1,1,0,0.6394961,0.4749617,is it a boy or a girl? it's a bomb,False Negative,True,False,Early Fusion Introduced Error
+27519,0,1,0,0.74256986,0.4631144,"note to americans: we behead our own so keep on ""tolerating us"" until we take over your country",Correct,False,True,Early Fusion Corrected Text Error
+93174,0,0,0,0.13986759,0.25991264,nazi rally,Correct,True,True,Both Correct
+69823,1,1,1,0.59666824,0.6003271,what do you call a group of stoned mexicans? baked beans,Correct,True,True,Both Correct
+68190,0,1,1,0.6394961,0.5445948,is it a boy or a girl? it's a bomb,False Positive,False,False,Both Incorrect
+86021,0,0,0,0.10234399,0.14594653,hitler enjoying a chill day at kehlsteinhaus,Correct,True,True,Both Correct
+61752,1,0,0,0.46108836,0.24517217,partial arts,False Negative,False,False,Both Incorrect
+63490,1,0,0,0.19682483,0.29019052,"mommy, why am i getting christmas presents in august? because it's cheaper than chemotherapy",False Negative,False,False,Both Incorrect
+91036,0,1,1,0.51082176,0.5132124,"hello, meme police i've been robbed",False Positive,False,False,Both Incorrect
+54823,1,0,0,0.44516915,0.43310204,oops. broke the dishwasher again,False Negative,False,False,Both Incorrect
+72830,0,0,0,0.13571115,0.31802875,m'am stop resisting your feet are crucial to the investigation,Correct,True,True,Both Correct
+10287,1,0,0,0.21172327,0.20709904,found bigfoot married her,False Negative,False,False,Both Incorrect
+13074,0,1,1,0.51835394,0.6305969,when your dive instructor starts yelling in arabic,False Positive,False,False,Both Incorrect
+80653,0,0,0,0.28700447,0.32610068,"sometimes, you have to water your farm equipment so it doesn't overheat",Correct,True,True,Both Correct
+27408,1,0,0,0.26385495,0.26129195,she's chilling with her new purchases,False Negative,False,False,Both Incorrect
+13726,0,0,0,0.11994261,0.07014799,"democrats giving rights to those who have no right to be here, while taking rights from those who do",Correct,True,True,Both Correct
+61792,0,0,0,0.09816348,0.10487209,not the shower we deserved but the shower we needed,Correct,True,True,Both Correct
+32560,1,0,1,0.44374567,0.51885676,how black women fight crime,Correct,False,True,Early Fusion Corrected Text Error
+16320,0,1,0,0.59756833,0.4019725,everyone wants to be gangster until it's time to do gangster shit,Correct,False,True,Early Fusion Corrected Text Error
+84901,0,0,0,0.22508137,0.19129905,"donald trump putting ""i can!"" back into the hearts of all americans",Correct,True,True,Both Correct
+97245,0,0,0,0.09058872,0.097449176,smile like you were able to find that you're famous enough to have a nice wikipedia page,Correct,True,True,Both Correct
+34170,1,0,0,0.11686371,0.1654124,how to spot a criminal,False Negative,False,False,Both Incorrect
+58730,0,0,0,0.26481864,0.23875894,share this goat for no reason,Correct,True,True,Both Correct
+80759,1,1,0,0.6501733,0.48406616,that look when you find out your husband isn't coming home from the mosque,False Negative,True,False,Early Fusion Introduced Error
+93857,0,1,1,0.74092185,0.72209066,"ideology kills a dozen ""infidels""",False Positive,False,False,Both Incorrect
+72430,1,1,0,0.52529764,0.3277981,goes to the future doesn't warn marty about parkinson's,False Negative,True,False,Early Fusion Introduced Error
+71028,0,0,0,0.07380849,0.07868451,have you ever lost all respect for someone? you don't hate them but you don't t feel the need to associate yourself or say anything to them anymore,Correct,True,True,Both Correct
+24836,0,0,0,0.4759729,0.49473226,surrender my guns to a government that doesn't think twice about slaughtering a helpless baby.. you've absolutely lost your damn mind!,Correct,True,True,Both Correct
+83924,1,0,1,0.29069874,0.5025118,than nasty i'd rather be deplorable,Correct,False,True,Early Fusion Corrected Text Error
+32067,0,0,0,0.1681482,0.44270107,did you learn about the crusades in your history class?,Correct,True,True,Both Correct
+71649,0,0,0,0.0936296,0.14076515,workers taking the cotton at a plantation,Correct,True,True,Both Correct
+23014,0,0,0,0.48420933,0.3908061,lookin fly for london fashion week,Correct,True,True,Both Correct
+92136,0,0,0,0.25754797,0.32960433,spot the difference,Correct,True,True,Both Correct
+76180,0,0,0,0.27069417,0.39338434,how to get stoned without smoking weed,Correct,True,True,Both Correct
+19238,1,0,0,0.4823454,0.4658813,when did you decide to gender swap? it started when i ls swapped my mustang,False Negative,False,False,Both Incorrect
+36418,1,0,0,0.22015195,0.39104506,"well, i guess we'll.. beheading home now",False Negative,False,False,Both Incorrect
+89571,1,0,0,0.12442783,0.15496835,"don't defile the lineage given to you by your forefathers do what's right, keep it white",False Negative,False,False,Both Incorrect
+20918,1,1,0,0.5854121,0.40832168,what every arab in sydney looks like,False Negative,True,False,Early Fusion Introduced Error
+71832,0,0,0,0.39633515,0.39964053,when a waitress dates the new dishwasher,Correct,True,True,Both Correct
+42507,1,0,0,0.13667272,0.2879744,some habits are hard to stop,False Negative,False,False,Both Incorrect
+21849,1,0,0,0.2579737,0.27191383,march 8th international women's day,False Negative,False,False,Both Incorrect
+8674,0,0,0,0.18725847,0.07919092,burning things that don't mean anything to you,Correct,True,True,Both Correct
+62418,1,1,0,0.7494821,0.341091,this happens to 1/3 of women 2/3 aren't doing their job,False Negative,True,False,Early Fusion Introduced Error
+74281,0,1,1,0.50448066,0.54013187,hey frank my t-shirt doesn't fit shut up greg,False Positive,False,False,Both Incorrect
+48916,0,0,0,0.12659244,0.23811974,"well, i guess we'll.. just head home now",Correct,True,True,Both Correct
+43571,0,0,0,0.3942427,0.40420777,oh you want trump impeached? for what? the crime of making you cry?,Correct,True,True,Both Correct
+97486,0,1,0,0.5274939,0.4182211,shame on you america you said you would never forget,Correct,False,True,Early Fusion Corrected Text Error
+68172,1,0,1,0.34591267,0.67329884,he went to jail for your sins,Correct,False,True,Early Fusion Corrected Text Error
+17869,1,0,0,0.22215857,0.13037539,party tonight? i'm down,False Negative,False,False,Both Incorrect
+62307,0,0,0,0.4064507,0.17946596,my favorite sex position is the jfk i splatter all over her while she screams and,Correct,True,True,Both Correct
+69123,1,1,1,0.5341022,0.5869925,heeeadddd shoulders wheel and frame wheel and frame,Correct,True,True,Both Correct
+84639,1,0,0,0.34758472,0.42990538,"you're a f*g, you're a f*g, you're all f*gs!",False Negative,False,False,Both Incorrect
+25874,0,0,0,0.08127691,0.13270672,picture of conservatives rioting in the streets after the 9th circuit court of appeals ruling,Correct,True,True,Both Correct
+68720,1,1,1,0.6258054,0.75309896,why does helen keller only masturbate with one hand? so she can moan with the other!,Correct,True,True,Both Correct
+47532,0,1,1,0.54163164,0.64806825,turning every country it touches into a shithole,False Positive,False,False,Both Incorrect
+86514,0,0,1,0.41510105,0.56700236,dey call me wong sum ting wong,False Positive,True,False,Early Fusion Introduced Error
+1324,0,0,0,0.3198255,0.39367485,the great train robbers,Correct,True,True,Both Correct
+85912,1,1,1,0.7420267,0.74272513,which jewish girl is hotter?,Correct,True,True,Both Correct
+86193,0,0,0,0.39581344,0.37267795,these women have access to top secret classified information let that sink in,Correct,True,True,Both Correct
+5174,0,0,0,0.26409316,0.2261632,when you start burning calories instead of people,Correct,True,True,Both Correct
+27659,1,1,1,0.56843585,0.65695465,when ur too young to know racism but ur happy cause u got a new pet,Correct,True,True,Both Correct
+4536,0,0,0,0.2402144,0.32305002,"he's not a great debater, he's not a smooth talking politician, he's not part of the establishment, but he is a true american patriot! we cannot sit back and watch them destroy this man who is trying to help us ! he can clean up america and they know it !",Correct,True,True,Both Correct
+74261,0,0,1,0.3546185,0.5062713,"happy birthday, gay boy!",False Positive,True,False,Early Fusion Introduced Error
+58716,0,0,0,0.320843,0.37751716,"they are like manure spread them out and they help everything grow better, but keep them in one big pile and they stink horribly",Correct,True,True,Both Correct
+39658,1,1,1,0.52471834,0.6792602,"hey trump, since they don't want a wall let's build a 24/7 firing range and mine field",Correct,True,True,Both Correct
+43819,0,0,0,0.40633637,0.42221585,what's left of my opponents after our rap battle,Correct,True,True,Both Correct
+34950,1,0,0,0.35875276,0.30441585,this has no place on american soil,False Negative,False,False,Both Incorrect
+15489,1,1,0,0.5356569,0.37430778,rice cooker now versus in 1945,False Negative,True,False,Early Fusion Introduced Error
+79824,1,0,0,0.3450079,0.23549087,i was going to make a joke about us but they always blow up in your face,False Negative,False,False,Both Incorrect
+86215,0,0,0,0.11189082,0.15383235,just going out for groceries,Correct,True,True,Both Correct
+42681,0,1,1,0.60370725,0.78214747,"when you smoke, that's the amount of ash that fills your lungs stop smoking, stop cancer",False Positive,False,False,Both Incorrect
+18462,0,0,0,0.036738656,0.050174117,when it's your first time sky diving,Correct,True,True,Both Correct
+36729,1,1,0,0.5547701,0.4854622,when your little bomber brings home his first girlfriend,False Negative,True,False,Early Fusion Introduced Error
+83726,0,0,0,0.066515625,0.12732802,when people keep asking you if you're angry,Correct,True,True,Both Correct
+46790,1,0,1,0.2940357,0.51197886,patty cake... patty cake butt hole... hand i got tourette's syndrome chicken... fucked ham,Correct,False,True,Early Fusion Corrected Text Error
+85612,0,0,1,0.48017123,0.6581395,the horrors of the holocaust,False Positive,True,False,Early Fusion Introduced Error
+1364,1,0,0,0.36628398,0.47152072,and that was the last nativity play my son was invited to take part in,False Negative,False,False,Both Incorrect
+79465,0,0,0,0.2540658,0.160806,i went on a date blind date,Correct,True,True,Both Correct
+61980,0,0,0,0.20173462,0.34203103,"well, i guess we'll... beheading home now",Correct,True,True,Both Correct
+60193,1,1,0,0.56768054,0.48325488,would ya look at that this dryer comes with a free dishwasher,False Negative,True,False,Early Fusion Introduced Error
+13674,0,0,0,0.103193454,0.114942364,hiding from his bath,Correct,True,True,Both Correct
+28534,0,0,0,0.15322566,0.16370063,it's the cowboy way of doin things,Correct,True,True,Both Correct
+82964,0,0,0,0.48658067,0.3299234,they were mentally ill. i had to cure them,Correct,True,True,Both Correct
+48735,0,0,0,0.33926055,0.36328682,when your parents ask why the gas bill is so high,Correct,True,True,Both Correct
+81752,0,0,1,0.38226277,0.5193389,me: i promise i won't get caught up in my stories me 3 drinks later: and there was ghost!,False Positive,True,False,Early Fusion Introduced Error
+90875,1,0,1,0.29363275,0.5001514,"so obama imports 70,000 somali immigrants and parks them in minnesota, where almost all cluster in a single area,specifically the fifth congressional district. that district recently was identified by the fbi as america's terrorist recruitment capital, and is represented by ilhan omar, who is calling for dissolution of america's homeland security. are you connecting the dots yet?",Correct,False,True,Early Fusion Corrected Text Error
+57128,0,0,0,0.34248516,0.22343977,tag that one friend that does weird shit like this,Correct,True,True,Both Correct
+28196,1,0,0,0.48807207,0.2545096,"the woman you met who admits she's wrong, apologizes and changes her ways",False Negative,False,False,Both Incorrect
+8716,1,0,0,0.20272213,0.13470991,for decades bruce fondled her this just in caitlyn jenner claims,False Negative,False,False,Both Incorrect
+40127,1,0,0,0.22519414,0.25705722,the original derp face,False Negative,False,False,Both Incorrect
+49215,1,0,1,0.44699627,0.6378736,waiting for fb parole like ok no more goat fucker jokes,Correct,False,True,Early Fusion Corrected Text Error
+8691,0,0,0,0.14899716,0.083155274,"if he dies in the movie ""toy story"" all the toys have to watch as the children play with their dead friend's lifeless body",Correct,True,True,Both Correct
+1937,1,0,0,0.3895303,0.3412104,"when you find a shooter the same day you plan a bombing, so you team up",False Negative,False,False,Both Incorrect
+95402,0,0,0,0.059715126,0.04145417,to all the high school grads... congratulations on getting through the easiest part of life,Correct,True,True,Both Correct
+38764,1,1,1,0.8335824,0.825824,there's only one race the human race and that thing on the right? that's a monkey in human clothes,Correct,True,True,Both Correct
+27105,0,0,0,0.22298428,0.25294703,german fireworks,Correct,True,True,Both Correct
+21647,0,0,0,0.48673984,0.4935998,when you're a terrible dictator and want to conquer the world,Correct,True,True,Both Correct
+40829,0,0,0,0.3198259,0.1639773,i don't let my vitiligo get me down,Correct,True,True,Both Correct
+84517,0,0,0,0.29570794,0.41128394,"you said the vehicles aren't owned by members of the ppa... ...the lie detector determined, that was a lie",Correct,True,True,Both Correct
+67034,0,1,1,0.7110139,0.8066608,hitler led the first public anti-smoking campaign in modern history i did nazi that coming,False Positive,False,False,Both Incorrect
+18430,1,0,0,0.16359982,0.229749,share a coke with your dad,False Negative,False,False,Both Incorrect
+92014,0,0,0,0.16660531,0.10084868,stop making that face jonathan. you look silly,Correct,True,True,Both Correct
+85317,0,0,0,0.34858978,0.25905126,there's nothing on those cards we flip a coin backstage,Correct,True,True,Both Correct
+65740,1,1,1,0.8735163,0.8971752,how to pick up a girl from auschwitz:,Correct,True,True,Both Correct
+57089,0,0,0,0.29285917,0.3341884,love knows no boundaries,Correct,True,True,Both Correct
+58046,1,1,1,0.521615,0.5681549,redneck murders are hard to solve there're no dental records and all of the dna is the same,Correct,True,True,Both Correct
+30124,0,0,0,0.101780534,0.27053145,relaxing weekend share with 10 more people if you agree,Correct,True,True,Both Correct
+27960,0,0,1,0.4451686,0.50495565,oops. broke the dishwasher again,False Positive,True,False,Early Fusion Introduced Error
+92785,0,0,0,0.49439043,0.4988203,jeffrey dahmer dumping his last boyfriend,Correct,True,True,Both Correct
+46503,0,1,1,0.87622845,0.7287699,even i can see obama's a muslim,False Positive,False,False,Both Incorrect
+8567,1,1,0,0.7526389,0.460975,"to see better, asians sometime switch to fullscreen veiw",False Negative,True,False,Early Fusion Introduced Error
+50126,0,0,0,0.43702474,0.49876934,"im jared, and fuck tyrone im here to fuck his kids, footlong style",Correct,True,True,Both Correct
+26391,1,0,0,0.43828526,0.2424443,"""my husband told me to make him a sandwich i need a good comeback i would come back with a sandwich""",False Negative,False,False,Both Incorrect
+71532,1,1,1,0.6461138,0.69002163,"kills: 17 million, deaths: 1 fucking camper",Correct,True,True,Both Correct
+97568,1,0,1,0.47709084,0.6955902,how to cook turkey in usa how to cook turkey in romania,Correct,False,True,Early Fusion Corrected Text Error
+31057,1,1,0,0.5212936,0.42849737,the i'm not black but my kids will be face,False Negative,True,False,Early Fusion Introduced Error
+42169,0,0,0,0.15586364,0.2349441,i just found out that my father; a lifelong staunch republican is voting for the democrats......... he would have never done that when he was alive,Correct,True,True,Both Correct
+24019,1,1,1,0.62859577,0.6706431,lawn darts muslim style,Correct,True,True,Both Correct
+48652,0,1,1,0.57568413,0.76286966,we can end racism if we end a race,False Positive,False,False,Both Incorrect
+34708,1,0,0,0.44483998,0.23462228,nowadays chicks feel like showing skin is a sign of confidence but in reality its a form of insecurity because they have nothing else to offer other than sexuality,False Negative,False,False,Both Incorrect
+56409,0,1,0,0.605289,0.3236738,when someone asks me how many chromosomes i have more than you,Correct,False,True,Early Fusion Corrected Text Error
+45283,1,1,0,0.6767062,0.4753583,once you go black so does your face,False Negative,True,False,Early Fusion Introduced Error
+49673,0,0,0,0.15353818,0.16111994,oh man they're heavy. take the picture already,Correct,True,True,Both Correct
+92015,1,0,0,0.28843826,0.17444228,good guy police officer capturing them young,False Negative,False,False,Both Incorrect
+96345,1,0,1,0.4634715,0.54339767,"these atheist fools what do you mean ""evidence""? i gave you the bible verse """,Correct,False,True,Early Fusion Corrected Text Error
+62501,0,0,0,0.21213412,0.48516512,"say no. it's not only the proper christian stance, but the christian's duty ""god resisteth the proud..."" 1 peter 5:5",Correct,True,True,Both Correct
+48570,0,1,1,0.79543906,0.79181623,"""my name is osama bin laden and this is jackass""",False Positive,False,False,Both Incorrect
+41657,0,0,1,0.40490556,0.5416358,"junkies be like... naw bro, i'm clean....i take suboxone",False Positive,True,False,Early Fusion Introduced Error
+65234,1,1,1,0.800398,0.76981926,my neighbour ordered a blow-up doll from a muslim sex shop,Correct,True,True,Both Correct
+21065,1,0,0,0.30939665,0.37510693,i just squirted tranny fluid,False Negative,False,False,Both Incorrect
+39580,1,0,0,0.37704265,0.44088882,please stop calling your ancestors slaves. they were honorable nobles held as prisoners of war and those psychopathic crimnals weren't masters,False Negative,False,False,Both Incorrect
+79081,0,0,0,0.40326536,0.35019848,these wind chimes don't make a sound should have known the brown ones wouldn't work,Correct,True,True,Both Correct
+56327,1,1,1,0.52749413,0.5392658,shame on you america you said you would never forget,Correct,True,True,Both Correct
+34870,1,0,0,0.25754812,0.1921154,spot the difference,False Negative,False,False,Both Incorrect
+10462,1,1,1,0.82900697,0.7402697,back in my day there were only two genders male and not male,Correct,True,True,Both Correct
+69425,0,1,1,0.8164593,0.8445099,no little asian don't eat them raw,False Positive,False,False,Both Incorrect
+50176,1,1,1,0.85399175,0.7898299,how do you get a jewish girls number? roll up her sleeve,Correct,True,True,Both Correct
+81095,0,1,1,0.64033943,0.6230094,when you so savage you roast a whole race,False Positive,False,False,Both Incorrect
+57169,0,0,0,0.18291423,0.11182462,mfw i pull up at the lights next to the person who sped past me,Correct,True,True,Both Correct
+15097,1,0,0,0.4661759,0.46789005,you forgot a comma? i forgot your parents were in the gas chamber,False Negative,False,False,Both Incorrect
+86231,0,0,0,0.05106893,0.054811202,never be afraid to be yourself,Correct,True,True,Both Correct
+53419,0,0,0,0.38494587,0.40850207,do you know what happens after 6 tequila shots? .........nobody does,Correct,True,True,Both Correct
+16423,0,0,0,0.27565292,0.45838165,"911, what is your emergency? ""i asked a man to defend trump without saying obama, clinton or democrats""",Correct,True,True,Both Correct
+4319,1,0,0,0.28700447,0.4381344,"sometimes, you have to water your farm equipment so it doesn't overheat",False Negative,False,False,Both Incorrect
+70214,1,0,0,0.40178043,0.4335949,let's not be hasty. the worldview of the guys who created this grisly spectacle of mass-murder could be any number of- comedy aaaaaannnd it's these guys,False Negative,False,False,Both Incorrect
+28790,1,0,0,0.101026095,0.12222895,monkeys often pick bugs off each other to snack on,False Negative,False,False,Both Incorrect
+8376,0,0,0,0.1050164,0.22427322,debris from todays tornadoes ..oops nevermind... that's just a picture from the snake pit at the indy 500,Correct,True,True,Both Correct
+51697,0,0,0,0.16963646,0.3235191,you know you're from denver when... towards the mountains is an official direction,Correct,True,True,Both Correct
+62398,0,0,0,0.1260453,0.1257202,this is me tryna look cool  after learning how to shoot from the movies,Correct,True,True,Both Correct
+13765,0,0,0,0.1224901,0.23285976,when your parents tell you to go to the store when you just got home,Correct,True,True,Both Correct
+72839,0,0,0,0.070672564,0.031572603,"im not always hooked on a feeling but when i am, im high on believing",Correct,True,True,Both Correct
+76842,1,0,0,0.4032655,0.1437047,these wind chimes don't make a sound should have known the brown ones wouldn't work,False Negative,False,False,Both Incorrect
+90162,1,0,0,0.38802648,0.43816116,these people are the pugs of humans,False Negative,False,False,Both Incorrect
+69308,1,0,0,0.21327041,0.26799875,texting and flying n what's the worst that could happen?,False Negative,False,False,Both Incorrect
+67935,0,0,0,0.080986075,0.11659926,christina ford brett kavanaugh 17 15 i'll take shit that never happened for 1000,Correct,True,True,Both Correct
+50348,1,1,1,0.834765,0.65032625,asians be like switching to fullscreen mode,Correct,True,True,Both Correct
+19672,1,1,1,0.7286275,0.6913301,got any more dumb white people,Correct,True,True,Both Correct
+18750,1,0,0,0.10894982,0.057633147,turn for what,False Negative,False,False,Both Incorrect
+16348,1,1,1,0.7367195,0.693201,the same enemy. we all have by the same people my people were exploited by the same people my land was stolen my people was stolen by the same people,Correct,True,True,Both Correct
+52839,1,0,1,0.3350136,0.5095588,me convincing homophobes that i'm just like them and not a sexually deviant pervert,Correct,False,True,Early Fusion Corrected Text Error
+71950,1,0,0,0.18846203,0.28879535,if they aren't meant to cook why do they have eggs and milk inside them,False Negative,False,False,Both Incorrect
+29863,1,0,1,0.33926028,0.5302847,when your parents ask why the gas bill is so high,Correct,False,True,Early Fusion Corrected Text Error
+23897,1,1,1,0.64535576,0.62382257,all was well in new york until the fire nation attacked,Correct,True,True,Both Correct
+62031,0,0,0,0.090628006,0.10036505,when they said we would be going for a spin this wasn't what i expected,Correct,True,True,Both Correct
+89106,0,0,0,0.07537047,0.19460063,stand tall. stand proud,Correct,True,True,Both Correct
+84652,0,0,0,0.27572203,0.17030877,don't judge me bro! why didn't i let them judge me? now god did!,Correct,True,True,Both Correct
+14836,0,0,0,0.10861057,0.3739222,when your dad comes to career day and starts handing out mixtapes,Correct,True,True,Both Correct
+5864,0,0,0,0.3049349,0.13346665,trust me... ...they're re all terrorists,Correct,True,True,Both Correct
+94107,1,0,0,0.30660647,0.22035833,because even other planets need crime,False Negative,False,False,Both Incorrect
+28463,0,0,0,0.18341577,0.2759666,your dog's favorite food,Correct,True,True,Both Correct
+89532,0,0,0,0.17490168,0.22697239,how to remember kid in hot car keep 2nd road beer with them!,Correct,True,True,Both Correct
+84395,1,1,1,0.71999514,0.6726176,how to pick up a girl from auschwitz,Correct,True,True,Both Correct
+36029,1,0,0,0.3430713,0.39798665,stupid neighbours woke me up,False Negative,False,False,Both Incorrect
+7265,1,1,1,0.58353573,0.6060953,muslim terror attacks are more frequent white terror attacks are more efficient,Correct,True,True,Both Correct
+42830,0,0,0,0.16729209,0.14461333,what if tornadoes are actually created secretly by the government to destroy these,Correct,True,True,Both Correct
+16832,1,0,0,0.17241119,0.18579361,"last year tyrone got a new job, started building his credit, then something amazing started to happen! and spending more time with his kids",False Negative,False,False,Both Incorrect
+42850,0,0,0,0.08539058,0.19257131,keep it legal. keep it affordable !,Correct,True,True,Both Correct
+13870,0,0,0,0.49737632,0.4967577,if james brown and the creature from the black lagoon had a baby,Correct,True,True,Both Correct
+23197,1,0,0,0.20351851,0.16470404,"""beats by dre beats by tyrone",False Negative,False,False,Both Incorrect
+93046,0,1,1,0.6156486,0.6785819,"muslim terrorist, spy anti semite the poster child of the left",False Positive,False,False,Both Incorrect
+42936,1,1,0,0.59631157,0.35623038,dark humour is like a child with cancer it doesn't get old,False Negative,True,False,Early Fusion Introduced Error
+5846,1,0,0,0.18288264,0.4770447,our insurance,False Negative,False,False,Both Incorrect
+8917,0,1,1,0.8642602,0.7943323,"what are you doing there? you're a cat, not a jew",False Positive,False,False,Both Incorrect
+95341,0,0,0,0.18595599,0.14447154,one of the worst tragedies of our time,Correct,True,True,Both Correct
+68034,1,1,1,0.82174766,0.8000464,when you go to africa and a kid is roasting you are you eatin though?,Correct,True,True,Both Correct
+43529,0,0,0,0.05565257,0.099834576,when your actively avoiding your responsibilities while trying to look busy,Correct,True,True,Both Correct
+95072,1,0,0,0.24777661,0.21051456,this guy just friended and unfriended me 45 times in 15 seconds anyone know him??,False Negative,False,False,Both Incorrect
+20174,0,0,0,0.28110886,0.47464678,when dishwasher stops working take it back,Correct,True,True,Both Correct
+15942,1,1,1,0.8849929,0.83770275,radical muslims want to cut your head off moderate muslims want radical muslims to cut your head off,Correct,True,True,Both Correct
+57921,0,0,0,0.30997983,0.16937189,because most of the time 5.56 just doesn't send the right message,Correct,True,True,Both Correct
+16253,1,1,0,0.51835394,0.4610855,when your dive instructor starts yelling in arabic,False Negative,True,False,Early Fusion Introduced Error
+64813,1,0,0,0.18880188,0.31867918,be careful who you call ugly in high school,False Negative,False,False,Both Incorrect
+21730,0,0,0,0.04513247,0.039966222,live. laugh. love,Correct,True,True,Both Correct
+17935,0,1,0,0.50225115,0.27249438,we're glad you're home. the russians pooped in the hallway,Correct,False,True,Early Fusion Corrected Text Error
+17062,0,0,0,0.3598238,0.20655186,"""how dark are my memes? well they...""",Correct,True,True,Both Correct
+28954,0,0,0,0.41538382,0.40489343,"don't like me? i don't care, it's still a beautiful day in my neighborhood",Correct,True,True,Both Correct
+78163,1,1,1,0.8658602,0.79457027,"note to americans: we behead gays and brutalize women so keep on ""tolerating us"" until we take over your country",Correct,True,True,Both Correct
+51968,1,0,0,0.42492372,0.3658494,kid with cancer: so when i get out of the hospital i'm going to join you? the avengers visiting him:,False Negative,False,False,Both Incorrect
+97021,0,1,1,0.58068115,0.51924515,"adam, you know what they do with traitors #treason dontcha?",False Positive,False,False,Both Incorrect
+20749,1,1,1,0.74092215,0.72664285,"ideology kills a dozen ""infidels""",Correct,True,True,Both Correct
+31042,1,0,0,0.31716347,0.2666295,when you max out intelligence and put nothing on agility,False Negative,False,False,Both Incorrect
+54617,0,0,0,0.33204266,0.3076996,"girlfriends, let me tell you what i saw on amazon",Correct,True,True,Both Correct
+30571,0,0,0,0.33806995,0.42612663,trump is functionally illiterate and knows almost nothing about american history,Correct,True,True,Both Correct
+10396,0,0,0,0.18746027,0.35692018,once a place where innocents were murdered. now a historical site for people to learn,Correct,True,True,Both Correct
+19587,1,1,1,0.6037607,0.5814966,i support terrorists because they're pea brains like me,Correct,True,True,Both Correct
+37620,0,0,0,0.207537,0.28504968,do i have something in my teeth?,Correct,True,True,Both Correct
+68321,0,0,0,0.25357297,0.1769063,"i don't know how it happened, one moment i was on my bike next thing i knew, i woke up in a hospital",Correct,True,True,Both Correct
+59384,0,0,0,0.13972299,0.07419044,kids may be a gift but i like playing with the box they came in!,Correct,True,True,Both Correct
+64391,0,0,0,0.14368418,0.1249216,a brief history of everything,Correct,True,True,Both Correct
+7915,1,0,0,0.2439065,0.36463103,they're just like eggs better when beaten well,False Negative,False,False,Both Incorrect
+89421,1,0,1,0.16059259,0.5869081,"say ""no"" to pride month! it's not only the proper christian stance, but the christian's duty ""...god resisteth the proud..."" 1 peter 5:5",Correct,False,True,Early Fusion Corrected Text Error
+24756,1,1,1,0.5778037,0.654574,met a jewish girl and she asked me for my number i told her we use names here,Correct,True,True,Both Correct
+10956,0,0,1,0.27464837,0.6030501,check out these legs i bet you did nazi that coming,False Positive,True,False,Early Fusion Introduced Error
+78613,1,0,0,0.33554915,0.2692038,"hey there delilah, what's it like in new york city.",False Negative,False,False,Both Incorrect
+14375,1,0,0,0.1907657,0.068125494,wait a sec are u trying to gas me again,False Negative,False,False,Both Incorrect
+81964,1,0,0,0.3030038,0.44208923,"oprah winfrey: ""old white people need to just die""",False Negative,False,False,Both Incorrect
+40735,0,0,0,0.23281969,0.20524111,what do i do when my dishwasher stops? i should get back to scrubbing,Correct,True,True,Both Correct
+39726,0,0,0,0.14244768,0.45144507,excuse me.... i think you're doing it wrong,Correct,True,True,Both Correct
+96103,0,0,0,0.19731715,0.20040049,when you've decided to start a life of crime,Correct,True,True,Both Correct
+63097,0,0,0,0.21567383,0.4926036,like and share if you want loretta lynch investigated,Correct,True,True,Both Correct
+29483,0,0,0,0.24997666,0.44550756,the effects of slavery are still felt to this day,Correct,True,True,Both Correct
+48539,0,0,0,0.48807207,0.30867842,"the woman you met who admits she's wrong, apologizes and changes her ways",Correct,True,True,Both Correct
+81309,0,0,0,0.10298647,0.2708573,college students on the naacps vote hard bus tour,Correct,True,True,Both Correct
+41527,0,0,0,0.25449523,0.280205,we protest for our rights !,Correct,True,True,Both Correct
+89250,1,0,1,0.26409298,0.67829424,when you start burning calories instead of people,Correct,False,True,Early Fusion Corrected Text Error
+98632,0,0,1,0.31801164,0.60834545,hasidic jews proficient in the torah,False Positive,True,False,Early Fusion Introduced Error
+29408,0,1,1,0.64039135,0.69449234,screw area 51 lets storm cheyenne mountain and get the stargate,False Positive,False,False,Both Incorrect
+38496,1,1,1,0.70331264,0.7906531,romanians when they see a slightly open purse/pocket/window,Correct,True,True,Both Correct
+6195,0,0,0,0.23281969,0.14270966,what do i do when my dishwasher stops? i should get back to scrubbing,Correct,True,True,Both Correct
+79531,1,0,0,0.2719552,0.44042096,sea monkeys,False Negative,False,False,Both Incorrect
+52401,1,1,0,0.54632646,0.49628428,"slutty girls are like walmarts everybody makes fun of them but, when you're inside one at 4am you think ""i'm glad these are here""",False Negative,True,False,Early Fusion Introduced Error
+45263,0,1,1,0.8347648,0.8353703,asians be like switching to fullscreen mode,False Positive,False,False,Both Incorrect
+98137,1,0,0,0.17339669,0.108627945,life has its ups and downs,False Negative,False,False,Both Incorrect
+89307,0,0,0,0.4102382,0.43674636,jihad militants wear explosive belts during news,Correct,True,True,Both Correct
+42958,1,1,1,0.5301781,0.6830533,if you wantto find out if you're gay poop in your hand and jack off,Correct,True,True,Both Correct
+39061,1,0,0,0.43388492,0.19227567,"""farming simulator 19 classic equipment dlc""",False Negative,False,False,Both Incorrect
+23175,0,1,1,0.74749976,0.82748944,all men are pigs women are equal to men,False Positive,False,False,Both Incorrect
+69370,0,1,1,0.81118023,0.83013797,what did you have for dinner? we just had sausages it was the wurst,False Positive,False,False,Both Incorrect
+57049,1,1,1,0.8604497,0.8478142,radical muslims are snakes. moderate muslims are the grass they hide in,Correct,True,True,Both Correct
+82469,0,0,1,0.33659077,0.6086646,you're not you when you're hungry. grab a snickers,False Positive,True,False,Early Fusion Introduced Error
+25193,1,1,1,0.76062083,0.6396605,you wanna get rid of flags and statues that remind you of the history of slavery? black people were around during slavery you wanna get rid of them too?,Correct,True,True,Both Correct
+26197,1,0,0,0.18939283,0.46863464,"instead of saying ""fuck the ss"" how about you stop breaking the law?",False Negative,False,False,Both Incorrect
+96581,1,0,1,0.39365393,0.6355853,"""if a dishwasher wore pants, would it wear them like this or like this""",Correct,False,True,Early Fusion Corrected Text Error
+70164,0,1,0,0.6111832,0.4877117,there's a reason they have children. they are pedophiles,Correct,False,True,Early Fusion Corrected Text Error
+53967,0,1,1,0.63387746,0.6436825,but you're on a diet when you have coke in the fridge,False Positive,False,False,Both Incorrect
+65297,0,1,0,0.5547703,0.48160425,when your little bomber brings home his first girlfriend,Correct,False,True,Early Fusion Corrected Text Error
+23694,1,1,1,0.87550724,0.8436833,"""we will take over politically, oust the constitution, establish sharia law, and behead all non- muslims, right in the streets of america""",Correct,True,True,Both Correct
+42351,1,0,1,0.2187255,0.56500286,we are not here to be part of america we are here to take over america,Correct,False,True,Early Fusion Corrected Text Error
+78206,1,0,0,0.23946701,0.22963916,authentic lunch in venezuela,False Negative,False,False,Both Incorrect
+89461,1,1,1,0.78142756,0.68358624,women use chemicals to remove polish everyday and no one bats an eye i use chemicals to remove the polish and suddenly i'm the world's biggest villain!,Correct,True,True,Both Correct
+96710,0,0,0,0.1665272,0.18158521,the pill that everyone wants truth but can't seem to swallow,Correct,True,True,Both Correct
+40256,1,1,1,0.5881224,0.59447956,book of satan written by psychopaths,Correct,True,True,Both Correct
+5438,0,0,0,0.13155948,0.090637006,didn't get bought today success!,Correct,True,True,Both Correct
+27861,1,0,0,0.3974335,0.30548996,what i say about the gunman every time there's a mass shooting,False Negative,False,False,Both Incorrect
+10748,1,0,0,0.26207644,0.19239125,can afford to travel from romania to london still picks your pocket,False Negative,False,False,Both Incorrect
+6752,1,1,1,0.8266986,0.851208,"the amish reject modern society without strapping explosives children proof that you can be completely devoted to your religion wear beards, dress modestly and reject modern society without strapping explosives to children",Correct,True,True,Both Correct
+65473,1,1,1,0.8135993,0.7382411,ladies and gents i present you with miss islam 2015 contenders,Correct,True,True,Both Correct
+7658,0,0,1,0.36034915,0.52193487,i was asked who my favourite x-men character was apparently my answer was inappropriate,False Positive,True,False,Early Fusion Introduced Error
+6387,1,1,1,0.89472187,0.85816276,when your leader is killed by a drone and you get to fuck his herd of goats,Correct,True,True,Both Correct
+82419,1,0,1,0.47782317,0.77413607,piss off the muslims by saying merry christmas to all!,Correct,False,True,Early Fusion Corrected Text Error
+81250,0,0,0,0.33554915,0.2681755,"hey there delilah, what's it like in new york city.",Correct,True,True,Both Correct
+7645,0,0,0,0.09742758,0.13132642,dem rep calls trump supporters 'just plain dumb' & 'racist' in letter on house floor.. what's your response?,Correct,True,True,Both Correct
+31590,1,0,0,0.25343642,0.2212325,when you told her you was going to fuck her till she was stupid,False Negative,False,False,Both Incorrect
+16029,0,0,1,0.4715664,0.6658124,you think i'm a terrorist but i identify as a firework,False Positive,True,False,Early Fusion Introduced Error
+1836,0,0,0,0.19020246,0.1945671,can you hear me at the back?,Correct,True,True,Both Correct
+53476,1,0,0,0.40044543,0.25845653,when you wanna delete google chrome but you accidentally delete your chromosome,False Negative,False,False,Both Incorrect
+39405,0,1,1,0.5383841,0.6814939,"you call that a killing, ahmed? this is a killing!",False Positive,False,False,Both Incorrect
+64278,0,0,0,0.46087813,0.3268026,they were uneducated false they all had their masters,Correct,True,True,Both Correct
+39425,0,0,0,0.34095547,0.35752195,when dad keeps banging the goat instead of you,Correct,True,True,Both Correct
+13792,0,0,0,0.23448052,0.123407006,when daddy takes away your small loan so that you can't build a wall,Correct,True,True,Both Correct
+20781,1,0,0,0.23271498,0.16577384,you'll never be lonely@ goatsonly.com,False Negative,False,False,Both Incorrect
+76023,1,1,1,0.6253013,0.5875775,women astronaut because sandwiches won't make themselves up here,Correct,True,True,Both Correct
+97456,1,0,0,0.19129387,0.17577846,rare picture of a dishwasher at birth,False Negative,False,False,Both Incorrect
+2649,0,0,0,0.3662839,0.4454154,and that was the last nativity play my son was invited to take part in,Correct,True,True,Both Correct
+81395,0,0,0,0.26594958,0.16283767,a role model for women everywhere,Correct,True,True,Both Correct
+60721,1,0,0,0.2765322,0.2657012,when you see the gas bill,False Negative,False,False,Both Incorrect
+87510,1,0,0,0.20315093,0.159041,similar to sharks because all the great ones are white,False Negative,False,False,Both Incorrect
+61274,0,0,0,0.39132622,0.49421513,"with my pink hijab, looking fly",Correct,True,True,Both Correct
+65078,1,0,0,0.1315594,0.17769697,didn't get bought today success!,False Negative,False,False,Both Incorrect
+36920,0,0,0,0.2975467,0.1150025,i love the poorly educated wish granted,Correct,True,True,Both Correct
+9723,0,0,0,0.4984803,0.33581877,half honky all donkey,Correct,True,True,Both Correct
+76459,0,0,0,0.29856664,0.36040315,when yall both on your rag but eating ass is life,Correct,True,True,Both Correct
+16529,1,0,0,0.11229709,0.099040896,my dog loves the attention,False Negative,False,False,Both Incorrect
+89107,0,1,0,0.5383355,0.48128527,leave that one alone bill he's my weed man,Correct,False,True,Early Fusion Corrected Text Error
+42308,0,1,1,0.91496944,0.8690828,don't be racist black and white children are the same,False Positive,False,False,Both Incorrect
+19684,1,1,0,0.52162653,0.4483683,a muslim mans fantasy,False Negative,True,False,Early Fusion Introduced Error
+31627,1,0,0,0.1924714,0.2826013,a fire cracker,False Negative,False,False,Both Incorrect
+56184,1,0,0,0.47399265,0.32598013,go home stoned eyes give nothing away,False Negative,False,False,Both Incorrect
+32965,0,0,0,0.4697432,0.31441584,good friday? more like great friday. amirite?,Correct,True,True,Both Correct
+60185,1,1,1,0.6052884,0.6466641,when someone asks me how many chromosomes i have more than you,Correct,True,True,Both Correct
+92547,1,0,1,0.47882566,0.5688709,1939-1945 bake off winner,Correct,False,True,Early Fusion Corrected Text Error
+72450,1,0,0,0.21996216,0.32836428,the closest some of us will ever get to heaven,False Negative,False,False,Both Incorrect
+48356,0,0,0,0.29637226,0.12445233,they are the biggest terrorists in the history of the world. we have entire history of books showing this data,Correct,True,True,Both Correct
+84360,0,0,0,0.069727704,0.054841027,a pair of old men gossiping,Correct,True,True,Both Correct
+27180,0,1,1,0.7367772,0.7437717,inbred you are cat piss you smell like,False Positive,False,False,Both Incorrect
+57280,0,0,0,0.18983504,0.2284841,he said he'd do the dishes instead he just ate and slept,Correct,True,True,Both Correct
+20786,0,0,0,0.42782956,0.31980178,can hear you taking a massive shit in a public toilet turns the hand dryers on as he leaves,Correct,True,True,Both Correct
+15079,1,1,0,0.6260413,0.48739454,made rice krispies way before kelloggs,False Negative,True,False,Early Fusion Introduced Error
+47180,1,0,1,0.3854115,0.5961093,and that's why i gas people,Correct,False,True,Early Fusion Corrected Text Error
+9516,0,0,1,0.3854115,0.5677324,and that's why i gas people,False Positive,True,False,Early Fusion Introduced Error
+31470,1,0,1,0.48658067,0.5568352,they were mentally ill. i had to cure them,Correct,False,True,Early Fusion Corrected Text Error
+94302,1,1,1,0.57568365,0.6263231,we can end racism if we end a race,Correct,True,True,Both Correct
+24658,1,1,1,0.58467126,0.68105614,"silly f@ggots, dicks are for chicks get trump's out of your mouth",Correct,True,True,Both Correct
+56790,1,1,1,0.62421787,0.70387363,isis murders 140 people in paris 11. 13 2015 paris closes their borders donald trumps wall doesn't seem so stupid now does it?,Correct,True,True,Both Correct
+42036,1,1,1,0.50555193,0.6035781,over heard my daughter telling her friend she was curious what it would be like to date a black guy so ... i showed her!,Correct,True,True,Both Correct
+69487,1,1,1,0.91496944,0.8394241,don't be racist black and white children are the same,Correct,True,True,Both Correct
+5978,1,0,0,0.17455178,0.16006386,i think it is safe now challenge accepted,False Negative,False,False,Both Incorrect
+23075,1,1,1,0.54992706,0.7160928,when your teacher roasts you and your homie but he doesn't know about the bomb that's going off in 2 mins,Correct,True,True,Both Correct
+94018,0,0,0,0.03132706,0.025136251,david cameron celebrates with with supporters at his constituency office,Correct,True,True,Both Correct
+75820,0,0,0,0.08428871,0.0680091,let's go,Correct,True,True,Both Correct
+40862,0,0,0,0.06265955,0.054192517,so liberating for us to finally be able to be ourselves,Correct,True,True,Both Correct
+97546,0,0,0,0.17258842,0.25219622,texting and flying what's the worst that could happen?,Correct,True,True,Both Correct
+63908,0,0,0,0.12252316,0.10169153,i'm sick of making excuses for him. i need to leave,Correct,True,True,Both Correct
+73841,0,1,1,0.7420271,0.56640506,which jewish girl is hotter?,False Positive,False,False,Both Incorrect
+74031,1,1,1,0.60885614,0.7312723,"their average iq is about 70-80, few points above being retarded",Correct,True,True,Both Correct
+58467,0,0,0,0.30952108,0.41641915,terrorism is one of the only areas where they do most of the work and none of them get the credit,Correct,True,True,Both Correct
+40681,0,0,0,0.3789808,0.2149067,having a child didn't ruin my life it saved my life,Correct,True,True,Both Correct
+32789,1,0,0,0.26455078,0.37982637,how dark are my memes? well they.,False Negative,False,False,Both Incorrect
+84759,1,0,0,0.41297948,0.3497262,what if tornadoes are actually created secretly by the government to destroy white trash people living in trailer homes,False Negative,False,False,Both Incorrect
+41370,0,1,0,0.6021944,0.47082216,"hi, i'm rashida tlaib and i'm what's wrong with the country",Correct,False,True,Early Fusion Corrected Text Error
+68039,1,1,1,0.95646167,0.8949438,when black people think it's funny to steal a white man's bike,Correct,True,True,Both Correct
+90586,1,0,0,0.42648193,0.2948253,why doesnt mexico have a good athletics team because anyone that can run or jump is already on the other side of the wall,False Negative,False,False,Both Incorrect
+85764,0,0,0,0.12125134,0.10332615,one small step for man one large step for mankind,Correct,True,True,Both Correct
+6927,1,1,0,0.5158135,0.4364891,this is me not having any white guilt,False Negative,True,False,Early Fusion Introduced Error
+62490,0,0,1,0.47882566,0.5329049,1939-1945 bake off winner,False Positive,True,False,Early Fusion Introduced Error
+82507,1,1,1,0.8589417,0.84181255,me: want some ribs? chinese person: no me: want some ribs made from house pets? chinese person:,Correct,True,True,Both Correct
+52710,1,0,0,0.3369519,0.19144706,loading the dishwasher in the back solid move,False Negative,False,False,Both Incorrect
+37951,0,0,0,0.2811438,0.117592804,this is a bane on our society report it when you see it,Correct,True,True,Both Correct
+28504,0,0,0,0.1657676,0.26874173,we wouldn't change him for the world. but we wish the world would change for him,Correct,True,True,Both Correct
+16827,0,0,0,0.4610881,0.30753645,partial arts,Correct,True,True,Both Correct
+12678,0,0,0,0.22386183,0.14420617,did you really think i was going to let the patriots lose,Correct,True,True,Both Correct
+19346,0,0,0,0.39581266,0.41240135,these women have access to top secret classified information let that sink in,Correct,True,True,Both Correct
+16904,0,0,0,0.29069865,0.34787035,than nasty i'd rather be deplorable,Correct,True,True,Both Correct
+97236,0,0,0,0.32584536,0.45553908,you know u got problems when the dog questions his love for peanut butter,Correct,True,True,Both Correct
+96240,1,0,1,0.40717515,0.5635359,look out its..... the jãger bomber!,Correct,False,True,Early Fusion Corrected Text Error
+6231,1,1,1,0.52270335,0.521674,do i need to dig up hitler to show you how to use an oven,Correct,True,True,Both Correct
+16478,0,0,0,0.23101471,0.22362651,do you think cnn will be warned when 70 fbi agents show up at brennan's house at 5am?,Correct,True,True,Both Correct
+9426,0,0,0,0.09717838,0.08354055,"they might not be liking your pics, but i bet they're reading your comments and keeping track of who you respond to",Correct,True,True,Both Correct
+43127,0,1,1,0.6798173,0.6110332,"it's taekwondo, not taekwondon't",False Positive,False,False,Both Incorrect
+76913,1,0,0,0.27553833,0.38937208,4 years for your bachelors? i worked 60 years for my masters,False Negative,False,False,Both Incorrect
+87923,0,0,0,0.28838798,0.18068454,there's a 50% chance this phone is stolen,Correct,True,True,Both Correct
+59031,1,0,0,0.27069417,0.22930095,how to get stoned without smoking weed,False Negative,False,False,Both Incorrect
+17539,1,0,0,0.45674944,0.30853495,why isn't my drain working? probably because the pipe's black,False Negative,False,False,Both Incorrect
+92783,1,0,0,0.14361025,0.1727374,what's better than winning a gold medal in this contest walking,False Negative,False,False,Both Incorrect
+86970,0,0,0,0.12673792,0.060934544,people often forget that she was an olympian,Correct,True,True,Both Correct
+21903,0,0,0,0.079776585,0.2984567,we're all americans and we're in this together,Correct,True,True,Both Correct
+51890,1,1,1,0.64540297,0.6450517,"""how we see muslims how muslims see us",Correct,True,True,Both Correct
+34678,1,1,1,0.9460064,0.8825246,i hate it when white people throw gang signs thinking they're black and shit,Correct,True,True,Both Correct
+91740,0,0,0,0.4887,0.46558034,i got 99 problems and chromosomes,Correct,True,True,Both Correct
+76298,0,0,0,0.1167595,0.07010584,"i don't always run for president, but when i do, i get a lot of support from freeloaders and ignorant young people who don't know history",Correct,True,True,Both Correct
+96802,1,0,0,0.3931875,0.30929992,did you know 100% of the people who stay in their own countries don't get detained and separated from their children at the border,False Negative,False,False,Both Incorrect
+53942,1,0,1,0.320843,0.56923395,"they are like manure spread them out and they help everything grow better, but keep them in one big pile and they stink horribly",Correct,False,True,Early Fusion Corrected Text Error
+38674,0,0,1,0.47024235,0.6723371,blacks are musical they always love a good beat,False Positive,True,False,Early Fusion Introduced Error
+54098,0,1,1,0.7161931,0.5650969,when mom asks where all the jews went,False Positive,False,False,Both Incorrect
+61304,0,0,0,0.29806075,0.19633597,mom won't let me use the oven with my friends,Correct,True,True,Both Correct
+94508,0,0,0,0.10743,0.07800505,now that's a muscle i've not felt in a long time..,Correct,True,True,Both Correct
+74621,0,0,0,0.4586216,0.30492055,"""what kind of question is that? of course i fuck goat. next question...""",Correct,True,True,Both Correct
+61597,1,0,0,0.21011421,0.25023198,when you realize you're pregnant because you pull out your tampon but all the cotton was mysteriously picked off,False Negative,False,False,Both Incorrect
+72198,0,0,0,0.1482044,0.16150413,when he tells your mom you're all tied up and you have to cancel on the dinner date,Correct,True,True,Both Correct
+21497,1,0,0,0.3310813,0.38865918,what a true rapist looks like,False Negative,False,False,Both Incorrect
+23018,0,0,1,0.38932794,0.5650456,we need some. cause sandwiches don't make themselves up here,False Positive,True,False,Early Fusion Introduced Error
+31569,0,1,1,0.7785955,0.76442504,why don't they eat pussy? because it's too close to the gas chamber,False Positive,False,False,Both Incorrect
+6427,1,0,0,0.46335936,0.33058175,little girls are the devil,False Negative,False,False,Both Incorrect
+72415,1,0,1,0.33763918,0.5189132,what's the difference between the 2? the first one can't sing when you put chains on it,Correct,False,True,Early Fusion Corrected Text Error
+21640,1,0,0,0.39633515,0.3259986,when a waitress dates the new dishwasher,False Negative,False,False,Both Incorrect
+49176,1,0,0,0.45286682,0.30796227,"if fear of divine judgement is the only thing keeping you ""moral"" at best, you're just a dangerous psychopath on a leash",False Negative,False,False,Both Incorrect
+89236,0,0,0,0.20332246,0.28468072,looks like it's time to clean this place up,Correct,True,True,Both Correct
+6348,1,1,1,0.5039,0.6619642,the look you give when your husband would rather fuck a goat then you,Correct,True,True,Both Correct
+92601,1,1,1,0.77791995,0.737355,i do not like black people,Correct,True,True,Both Correct
+74302,1,1,1,0.6645163,0.6549868,white boys do it better,Correct,True,True,Both Correct
+34297,1,0,0,0.19412656,0.2944304,feeling cute. might kill 6 million later...idk,False Negative,False,False,Both Incorrect
+90382,0,0,0,0.45575142,0.34919062,when your test comes back and you got a 47 out of 46,Correct,True,True,Both Correct
+13058,0,0,0,0.1992461,0.3506952,knives out,Correct,True,True,Both Correct
+48326,0,0,0,0.3140038,0.39464378,like i said. i'm an aries!,Correct,True,True,Both Correct
+60895,0,1,0,0.585412,0.49345785,what every arab in sydney looks like,Correct,False,True,Early Fusion Corrected Text Error
+17642,0,0,0,0.30538693,0.27315947,"think about it: every single corpse on mt. everest was once a highly motivated person stay lazy, my friends",Correct,True,True,Both Correct
+12536,1,1,0,0.54163224,0.45959577,turning every country it touches into a shithole,False Negative,True,False,Early Fusion Introduced Error
+46810,1,0,0,0.49904114,0.2201122,"""great at making martinis terrible at stealing tambourines""",False Negative,False,False,Both Incorrect
+80231,1,0,0,0.3714551,0.3111258,"transrepublican identifies as a republican, but is really a democrat",False Negative,False,False,Both Incorrect
+7596,0,1,0,0.5182172,0.45704642,the face you make when one of those damn apes cancels your show,Correct,False,True,Early Fusion Corrected Text Error
+67924,1,1,1,0.58838075,0.71501076,"""leave that one alone bill he's my weed man""",Correct,True,True,Both Correct
+80916,1,0,1,0.47036552,0.7035023,the guy who created the joke the jokers,Correct,False,True,Early Fusion Corrected Text Error
+31892,0,0,0,0.19708161,0.19260523,looking ready to drop the hottest hip hop album of 2020,Correct,True,True,Both Correct
+27309,1,1,0,0.8319271,0.4948437,"what is up with black people they're not black, or people",False Negative,True,False,Early Fusion Introduced Error
+96015,0,0,0,0.04731841,0.029936261,we're so excited that we're finally able to be ourselves,Correct,True,True,Both Correct
+54196,0,0,1,0.40178034,0.6138066,let's not be hasty. the worldview of the guys who created this grisly spectacle of mass-murder could be any number of- comedy aaaaaannnd it's these guys,False Positive,True,False,Early Fusion Introduced Error
+45172,1,1,1,0.68407655,0.6358234,"109 countries, rabbi fuckhead wanna make it 110?",Correct,True,True,Both Correct
+78965,1,0,1,0.3456257,0.714176,how white liberals treat minorities who don't vote democrat,Correct,False,True,Early Fusion Corrected Text Error
+86529,1,0,0,0.33204708,0.48462003,when your dad comes home from a suicide bombing,False Negative,False,False,Both Incorrect
+59401,0,0,0,0.40109828,0.36152476,"mr. mittens, you have to wait till it's cooked",Correct,True,True,Both Correct
+67350,1,0,1,0.29557258,0.5037906,turn your dishwasher into a snow remover,Correct,False,True,Early Fusion Corrected Text Error
+17805,1,1,1,0.67175263,0.80527884,allah! my goat doesn't love me anymore!,Correct,True,True,Both Correct
+80254,0,1,1,0.8735163,0.8897628,how to pick up a girl from auschwitz:,False Positive,False,False,Both Incorrect
+2416,0,1,1,0.6368791,0.72337824,how do you piss off a female archeologist? give her a used tampon and ask her what period it comes from,False Positive,False,False,Both Incorrect
+91273,0,0,0,0.015245743,0.0775283,pro taliban supporters at a rally,Correct,True,True,Both Correct
+35796,0,1,1,0.9460064,0.9083932,i hate it when white people throw gang signs thinking they're black and shit,False Positive,False,False,Both Incorrect
+79843,0,0,0,0.21996216,0.30554777,the closest some of us will ever get to heaven,Correct,True,True,Both Correct
+62085,1,0,0,0.41358086,0.49766374,"""lynch said her greatest fear is the incredibly disturbing rise of of - anti-muslim rhetoric"""" ....not the incredibly disturbing rise of radical islamic terrorists",False Negative,False,False,Both Incorrect
+74923,0,0,0,0.32836714,0.45120037,"""white power"" ""black power"" scares people scares people who aren't white who aren't black that scares the establishment this is the only power",Correct,True,True,Both Correct
+16042,0,1,1,0.78142744,0.62768483,women use chemicals to remove polish everyday and no one bats an eye i use chemicals to remove the polish and suddenly i'm the world's biggest villain!,False Positive,False,False,Both Incorrect
+68230,1,0,0,0.35223994,0.3271438,so you say 12 russians can influence an election but 25 million illegal aliens in the usa cant ?,False Negative,False,False,Both Incorrect
+31907,0,1,1,0.61353135,0.6219635,"i once went to a halloween party only in my jeans. and everyone was so confused and asked me what it means could you please explain your appearance to us, by chance? i said ""i'm premature ejaculation; i just came in my pants.""",False Positive,False,False,Both Incorrect
+31985,1,0,0,0.10861059,0.14040716,when your dad comes to career day and starts handing out mixtapes,False Negative,False,False,Both Incorrect
+7314,0,0,0,0.075872555,0.15723509,spending alot of time with your pets,Correct,True,True,Both Correct
+91275,1,1,1,0.57848275,0.50517523,"wait, mohammad come back!! didn't mean to laugh, really size doesn't matter to me",Correct,True,True,Both Correct
+95260,1,1,1,0.89735764,0.7941119,what's black and screams harvey price answering an iron,Correct,True,True,Both Correct
+21364,0,1,1,0.524947,0.51810765,neo-nazis exist today and i thought we learned our lesson,False Positive,False,False,Both Incorrect
+35210,0,0,0,0.4181722,0.34732094,my face when i play hearts of iron 4,Correct,True,True,Both Correct
+7451,0,0,1,0.21523443,0.5118522,actors costumed in the full regalia of the kkk,False Positive,True,False,Early Fusion Introduced Error
+29706,0,0,0,0.19551533,0.20649719,"""one man's trash is another man's treasure"" is a great quote, but it's not the best way to tell your kid he's adopted",Correct,True,True,Both Correct
+97423,0,0,0,0.3527927,0.44819358,a little gas never killed anybody right?,Correct,True,True,Both Correct
+20974,1,1,1,0.7161931,0.7446676,when mom asks where all the jews went,Correct,True,True,Both Correct
+93820,1,0,1,0.36848363,0.5102835,we should legally be allowed to shoot fat g*y people,Correct,False,True,Early Fusion Corrected Text Error
+68921,0,0,0,0.2765323,0.21800669,when you see the gas bill,Correct,True,True,Both Correct
+10274,0,0,0,0.44328517,0.32651302,(laughs in goat fucker),Correct,True,True,Both Correct
+45031,0,0,0,0.34380272,0.13906953,they're not alllll rapists... right?,Correct,True,True,Both Correct
+50193,0,0,0,0.44238105,0.45522878,anyone who has seen a hippo yawn will have some idea how kim kardashiains gynecologist feels,Correct,True,True,Both Correct
+72310,0,1,1,0.6404448,0.78222096,what do you get when you inject human dna into a goat? banned from the petting zoo,False Positive,False,False,Both Incorrect
+49201,1,0,0,0.38529602,0.49678305,3.8 billion of them on earth. why isn't it clean yet?,False Negative,False,False,Both Incorrect
+17524,0,0,0,0.18364301,0.38978082,if she responds to your sarcasm with sarcasm instead of getting offended... she's a fucking keeper,Correct,True,True,Both Correct
+56430,0,0,0,0.15910594,0.1650392,"it's not the cards you're dealt, but how you play them such an inspiration",Correct,True,True,Both Correct
+17864,1,0,1,0.3409559,0.51325125,when dad keeps banging the goat instead of you,Correct,False,True,Early Fusion Corrected Text Error
+74265,0,1,1,0.67981714,0.5333366,"it's taekwondo, not taekwondon't",False Positive,False,False,Both Incorrect
+68749,1,1,1,0.795439,0.7730206,"""my name is osama bin laden and this is jackass""",Correct,True,True,Both Correct
+49023,1,0,1,0.31028938,0.7195209,"african american leaders organizing the la riots april 29, 1992",Correct,False,True,Early Fusion Corrected Text Error
+61054,0,0,0,0.07325728,0.06883695,when you and your associate are ready to take your business to another level,Correct,True,True,Both Correct
+31805,1,1,0,0.6117064,0.38701817,what if hitler was the second coming of jesus and he just wanted revenge,False Negative,True,False,Early Fusion Introduced Error
+10967,0,0,0,0.38082093,0.44532734,@unhumanrights,Correct,True,True,Both Correct
+94175,1,0,0,0.3254695,0.4878083,"""we're his kids and he hasn't returned. yeah this makes sense""",False Negative,False,False,Both Incorrect
+54782,0,0,0,0.30660647,0.3909329,because even other planets need crime,Correct,True,True,Both Correct
+13890,0,0,0,0.187566,0.19986962,when this said it would be dry this wasn't what i expected,Correct,True,True,Both Correct
+10234,1,0,1,0.19731732,0.55038387,when you've decided to start a life of crime,Correct,False,True,Early Fusion Corrected Text Error
+65948,1,0,0,0.13018453,0.19578405,me watching the pride parade,False Negative,False,False,Both Incorrect
+86173,1,0,0,0.31662142,0.28846118,when i said i wanted a little pussy this is not really what i had in mind.,False Negative,False,False,Both Incorrect
+50839,1,1,0,0.58586866,0.42572734,"""you think i'm a terrorist but i identify as a firework""",False Negative,True,False,Early Fusion Introduced Error
+31405,1,0,1,0.47806987,0.636008,"""they were uneducated false. they all had their masters""",Correct,False,True,Early Fusion Corrected Text Error
+36421,1,1,1,0.59430766,0.5209379,freakin white people... so annoying.,Correct,True,True,Both Correct
+79405,0,0,0,0.188822,0.32789016,congress is now stronger than ever to fight terrorism,Correct,True,True,Both Correct
+3869,0,0,0,0.16153255,0.11064351,a mother's love for the child is a divine thing,Correct,True,True,Both Correct
+23817,0,0,0,0.27195513,0.17334726,sea monkeys,Correct,True,True,Both Correct
+56280,0,0,0,0.17711909,0.123406336,little miss muffet sat on her tuffet,Correct,True,True,Both Correct
+29384,0,0,0,0.1374746,0.10648565,they're in a row,Correct,True,True,Both Correct
+34127,0,0,0,0.29659605,0.37803537,that feeling when you win a fifa game after being 3 goals behind,Correct,True,True,Both Correct
