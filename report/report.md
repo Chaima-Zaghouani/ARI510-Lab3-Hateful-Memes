@@ -1,6 +1,6 @@
 # Multimodal Hateful Meme Classification: Text, Image, and Fusion Approaches
 
-**ARI 510 — Lab 3 (Graduate Track)**  
+**ARI 510 — Lab 3 (Graduate Student)**  
 **University of Michigan–Flint · Fall 2026**  
 **Student:** Chaima Zaghouani  
 **Code:** [`code/Lab3_Hateful_Memes.ipynb`](../code/Lab3_Hateful_Memes.ipynb)
@@ -125,9 +125,15 @@ The frozen BERT and ResNet encoders were not trained specifically on hateful mem
 
 The model uses fixed encoders, simple MLPs, a fixed 0.5 threshold, and a limited dev set. The early-fusion model still missed 264 of 490 hateful test memes. Future work could evaluate fine-tuning, cross-modal attention, feature scaling, class-aware losses, and development-only threshold calibration. These are **suggestions, not completed experiments**.
 
-## 9. Personal Reflection — REQUIRED: WRITE IN YOUR OWN WORDS
+## 9. Personal Reflection:
 
-**[STUDENT TO COMPLETE BEFORE SUBMISSION. The assignment explicitly prohibits AI-generated reflection. Replace this paragraph with your own specific experience, using your work log: a real problem you debugged, what evidence helped you diagnose it, a surprising result you checked, a decision you would change, and why. Do not submit this placeholder.]**
+This lab helped me understand how different ways of combining text and image information can affect classification performance.
+One important lesson was that adding more information does not automatically improve a model. I initially expected the image features to provide useful information alongside the text, but the image-only classifier performed much worse than the text-only classifier. Even in the weighted late fusion experiment, the best development result was obtained by giving all the weight to text.
+I also learned why it is important to evaluate models using more than accuracy. For example, the image-only classifier achieved 50.90% test accuracy, but its hateful-class recall was only 0.0184. This means it identified very few hateful memes correctly, even though its accuracy was close to 51%.
+Another useful lesson was the importance of sanity checks and early stopping. The classifiers were able to memorize 20 training examples, but their development performance remained limited. This helped me understand the difference between fitting the training data and generalizing to unseen examples.
+The error analysis was especially interesting because it showed that early fusion could both correct and introduce errors. Looking at the actual memes helped me see how difficult it can be to interpret content that combines images, humor, sensitive language, and historical references.
+If I continued this project, I would investigate better ways to model interactions between text and images, such as attention-based multimodal architectures. I would also explore feature normalization, class imbalance handling, and decision-threshold selection using the development set.
+Overall, this lab gave me practical experience with multimodal classification, model evaluation, and error analysis. It also showed me that understanding why a model makes mistakes is just as important as improving its performance metrics.
 
 ## 10. Work Log Summary
 
@@ -152,8 +158,6 @@ The notebook records the following completed stages; it does not provide verifie
 | Coding and debugging | Yes | Creation and advice/feedback: Asked ChatGPT to help develop portions of code, identify coding errors, and suggest debugging corrections. | Executed code in Google Colab, inspected error messages, and verified the corrected code and experimental outputs. |
 | Analysis and interpretation | Yes | Information and advice/feedback: Asked ChatGPT to explain evaluation metrics, compare model results, and review interpretations. | Checked the explanations against the experimental outputs, evaluation tables, and figures. |
 | Report writing, formatting, editing | Yes | Creation and advice/feedback: Used ChatGPT for grammar correction, improving clarity, GitHub documentation, and assistance with report drafting and formatting. | Reviewed the report against the lab instructions, checked numerical results, and revised wording as needed. |
-
-The personal reflection in Section 9 must be independently written by the student, as required by the lab sheet. Chat logs are optional but encouraged.
 
 ## 12. Reproducibility and References
 
