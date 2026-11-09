@@ -46,6 +46,15 @@ Early fusion achieved the highest test accuracy and hateful-class F1-score among
 
 The weighted late-fusion experiment selected a text weight of 1.0 on the development set, producing the same predictions as the text-only classifier.
 
+### Test Performance Comparison
+
+![Test model comparison](results/figures/test_model_comparison.png)
+
+### Graduate Experiment: Weighted Late Fusion
+
+![Weighted late fusion results](results/figures/weighted_late_fusion.png)
+
+
 ## 4. Repository Structure
 
 ```text
